@@ -1,8 +1,10 @@
 # Release process
-* The mion project follows a quartelry release cycle, with releases targeting December, March, June and September of each year
-* The releases are named <yocto_branch>-\<year>.\<month>, for example `dunfell-2020.12`
-* Releases code are named alphabetically after the islands of ireland [listed here](https://en.wikipedia.org/wiki/List_of_islands_of_Ireland) - Achill, Blasket, ...
-* In the interest keeping things simple and managabe there is currently no branching straegy for releases
+* The mion project follows a quarterly release cycle, with releases targeting December, March, June and September of each year
+* The development process consists of 10(ish) weeks of development work followed by a feature freeze after which only code that is fixing a specific issue or but will be merged
+* Releases are named <yocto_branch>-\<year>.\<month>, for example `dunfell-2020.12`, with a -rc{1,2,..} suffix for release candidates
+  * The final release tag _MUST_ point to the same commit as the last release candidate
+* Release are code named alphabetically after the [islands of Ireland](https://en.wikipedia.org/wiki/List_of_islands_of_Ireland) - Achill, Blasket, ...
+* In the interest keeping things simple and manageable there is currently no branching strategy for releases
 * **Strictly no releases on a Friday - EVER - no exceptions**
 
 ## Released and tagged repos:
@@ -38,7 +40,7 @@
 ## Creating the release
 - Create and push an annotated tag containing the release notes to the five repos listed above
 - Create a "Release" on the top level mion repo, using the new tag and paste in the same release notes 
-  - It might be necessary to slightly change the formatting of the release notes here as they will be rendedred as Markdown, eg. bullet lists
+  - It might be necessary to slightly change the formatting of the release notes here as they will be rendered as Markdown, e.g. bullet lists
 
 #### Format for annotated tags and GitHub release text
 1. *Main features and improvements*
@@ -48,5 +50,4 @@
 
 
 ## TODO
-- Release testing should be defined in a test plan
 - Formalise process for release announcement
