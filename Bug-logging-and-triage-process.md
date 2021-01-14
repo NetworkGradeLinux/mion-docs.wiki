@@ -1,4 +1,4 @@
-# Logging a bug
+# Logging a bug or requesting a new feature
 New bugs should be logged into the top level mion repo using the [provided templates](https://github.com/NetworkGradeLinux/mion/issues/new/choose)
 
 # Triage process
