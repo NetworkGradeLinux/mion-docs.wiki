@@ -20,6 +20,92 @@ See Template Below. Minutes are organized with most recent meeting on top.
 ### TODO
 
 --------------------------------------------------------------------------------
+## 2021-01-27
+
+### Attending
+John Toomey(NGL maintainer), Katrina Prosise(NGL docs maintainer),
+Niamh McNally(Project Manager) Eilís Ní Fhlannagáin(NGL Maintainer and Project
+Lead) Sinead Readman, Steve Noble
+
+### Minutes
+
+Katrina Prosise
+
+### Project Manager
+
+Niamh McNally
+
+### Notes
+
+
+Issues added to backlog:
+
+* Define update strategy for all installation types; keeping things up-to-date,
+  documentation, needed for security issues...install new image as we do now, or
+  have a separate process. There is a need to have a discussion. 
+  * Should be defined in docs --"how we do it now". 
+  * Converted to issue [mion #90](https://github.com/NetworkGradeLinux/mion/issues/90)
+
+* Documentation needs a QA process converted to issue [mion-docs #171](https://github.com/NetworkGradeLinux/mion-docs/issues/171)
+
+* Create a non Mender usb install image. Converted to issue on backlog, not for
+  this release. Yocto Project has tools for this it seems
+  
+* BSP review --identify and suggest fixes for duplicate code including defconfg
+  Likely won't happen for this release. [mion #92](https://github.com/NetworkGradeLinux/mion/issues/92)
+  
+* Figure out why the mender and onie boot sequences (systemd) varies; project
+  lead answered: "mender sets env variables, likely different than onie, with
+  more verbose and colorful output". Being left as a note, as mender will likely
+  be removed in the future. 
+  
+* How to update machine specific out of tree kernel modules, possibly with DKMS
+  or binary packages and how it affects secure boot; Part of it is a
+  documentation task, and figuring out the approach. Bug reporter to be asked to
+  fill out body of issue.Converted to [mion issue #93](https://github.com/NetworkGradeLinux/mion/issues/93)
+  
+* Add troubleshooting guide.... Project lead: diff between Yocto and mion,
+  largely pointing to YP docs, and then focusing on mion specific issues, should
+  be limited. Left as a note for now, needs further discussion, likely for next
+  release.
+
+### Blocked
+
+None
+
+### In Progress
+
+Sanity check/update on issues. Project manager mentioned focus on bug triage,
+Currently not many bugs, could discuss other issues if needed and time allows.
+
+#### Review project lead assigned issues.
+
+* Add additional layers for a sensible world build(mion 54) --needs description
+* mion package feed and world builds, related to above, we need another build
+  machine as this can take up a lot of space and resources
+* Barefoot SDE, NDA is signed, recipe is being written, progress is being made,
+  however there's a lot that needs to be figured out. 
+  
+####  Review john Toomey(NGL Maintainer) assigned issues
+
+* Add support for secure boot.(meta-mion 36) bios needing to be updated on test
+  hardware, seems to be working on the machine, should be figured out soon.
+  
+* onie grub install script should use all avaiable disk space (meta-mion #58)
+  quick fix, however needs to be tested, should likely be done soon. Community
+  has logged bugs for this, so will remain high priority
+
+#### Katrina Prosise
+
+* qemu --in progress
+* testing guide --in progress, organinzing issues that need to be done
+
+
+### TODO
+
+None.
+
+--------------------------------------------------------------------------------
 
 ## 2021-01-13
 
