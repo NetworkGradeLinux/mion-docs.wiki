@@ -20,6 +20,41 @@ See Template Below. Minutes are organized with most recent meeting on top.
 ### TODO
 
 --------------------------------------------------------------------------------
+## 2021-02-10
+
+### Attending
+
+Niamh, John, Gawen, Katrina, Steve
+
+### Minutes
+
+Katrina
+
+### Project Manager
+Niamh
+### Notes
+
+No new bugs needing triage
+
+Testing plan, secure boot, and stratum status was discussed, in regards to
+practicality of including in next release and progress made.
+
+
+Information/resources for qemu and onie was also discussed.
+
+### Blocked
+
+--
+
+### In Progress
+
+--
+
+### TODO
+
+--
+
+--------------------------------------------------------------------------------
 ## 2021-01-27
 
 ### Attending

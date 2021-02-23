@@ -1,5 +1,24 @@
 # NGL mion Engineering Sync Minutes
 
+
+
+## 2021-02-17
+
+### Agenda
+
+Discussion of P4, progress is being made. 
+
+Update on mion QEMU, switched from arm to x86-64
+Update on se-linux
+
+Discussion of Dent and ONL
+switch dev already in kernel
+
+
+## 2021-02-03
+
+No Engineering Sync due to project lead absence 
+
 ## 2012-01-20
 
 ### Agenda
