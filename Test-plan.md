@@ -7,8 +7,8 @@ Welcome to the mion Testing and Quality Assurance wiki!
 
 TODO: add summary of overall test plan
 
-Scripts and configuration files related to testing will be available in
-[mion-testing](https://github.com/NetworkGradeLinux/mion-testing). Wrote
+Scripts, configuration files, and test results  will be available in
+[mion-testing](https://github.com/NetworkGradeLinux/mion-testing). Did you Write
 something to assist with testing that may help other mion developers? Open a
 pull request there!
 
@@ -37,10 +37,14 @@ test suites that are included in a packages source, and outputs the results
 as `<PASS/FAIL/SKIP>: <testname>` Many recipes
 [already have ptests enabled](http://layers.openembedded.org/layerindex/branch/master/recipes/?q=inherits%3Aptest).
 
-For those that do not, they can be written and included in a recipe. To make
-things easy, there's ptest-runner, which runs all the ptests on the target.
+For those that do not, they can be written and included in a recipe.This is
+detailed in the Yocto Project wiki on
+[ptests](https://wiki.yoctoproject.org/wiki/Ptest). This should
+be done whenever possible for packages that add important functionality; i.e.
+`onlpdump` provided by `onlpv1`.
 
-To enable them, add the following to `local.conf`:
+ To make things easy, there's ptest-runner, which runs all the ptests on the
+ target.To enable them, add the following to `local.conf`:
 
 ```shell
 EXTRA_IMAGE_FEATURES += "ptest-pkgs"
@@ -50,15 +54,10 @@ IMAGE_INSTALL_append = "ptest-runner"
 Log into the target and run `ptest-runner`. Individual ptests can be found in
 `/usr/lib/<package>/ptest`. Note that ptest-runner does not save the results.
 To do so, direct output into a file. For release candidate testing, run
-the `release_candidate_ptest.sh` (**NI**) to save and upload the results.
+the `release_candidate_ptest.sh` (**NI**) to save and upload the results, or p. Ptests
+should be ran on all targets, and at a minimum during release candidate testing.
 
-Ptests can be added as detailed in the Yocto
-Project wiki on [ptests](https://wiki.yoctoproject.org/wiki/Ptest). This should
-be done whenever possible for packages that add important functionality; i.e.
-`onlpdump` provided by `onlpv1`.
 
-Ptests should be ran on all targets, and at a minimum during release candidate
-testing.
 
 ### Automated Runtime Tests
 
@@ -69,8 +68,8 @@ it is generally sufficient to do so for qemu. Running these tests on hardware
 requires a number of additional steps and resources, see
 <https://www.yoctoproject.org/docs/current/dev-manual/dev-manual.html#performing-automated-runtime-testing>.
 
-It is also possible to create an additional test which uses the python unittest
-framework. 
+It is also possible, using the python unittest framework, to create 
+additional tests.
 
 ### Continuous Integration
 
@@ -81,13 +80,15 @@ TODO: Outline of our CI setup and links to GH CI information
 TODO: this may just belong in the CI section and under the various test types
 above
 
+Test results should go into `mion-testing`.
+
 ### Testing and QA for Documentation
 
 Documentation covers:
 
 1. mion-docs
 2. mion dev wiki
-3. Repo based documentation
+3. Repo based documentation.
 
 All documentation must be checked that it follows the [style guide](). Markdown
 files should be checked with
@@ -101,7 +102,7 @@ are unsure.
 It is also advisable --and for mion-docs and any documentation with an image 
 a requirement, that markdown is rendered
 locally before being published. [Grip](https://pypi.org/project/grip/)
-is a useful tool you can use for this, and follows github flavored markdown.
+is a useful tool you can use for this, and follows Github flavored markdown.
 
 All links must be checked to ensure they are working and pointing to the correct
 target.
@@ -112,8 +113,9 @@ check for accuracy, and to assure that any edge case is covered. Whenever
 possible, this should be done by someone other than the author. Feel free to ask
 the community, such as the general Slack channel, for volunteers.
 
-See the following subsections for QA specific to documentation type.
-[Release Canidate Testing]() also has additional steps that must be followed.
+The following subsections have QA steps that is specific to documentation type.
+[Release Canidate Testing](#release-canidate-testing) also has additional steps
+that must be followed.
 
 #### mion-docs
 
@@ -142,20 +144,104 @@ script or new functionality) should be documented.
 
 ## Daily/Nightly
 
+TODO: Testing and CI needs to be worked out. P-tests will be the easiest to
+setup here. Automated runtime tests will be a bit trickier.
+
 ## Release Candidate Testing
 
-TODO: This must be done ASAP
+**See [Release Process](https://github.com/NetworkGradeLinux/mion-docs/wiki/Release-process)for general release information.**
 
-### Hardware
-### Operating System
-### ONIE
-### ONL
+In the future, it is likely that much of the testing will be managed by a
+dedicated QA team. Currently, the responsibility falls to the maintainers of
+each repository. However, responsibilities and roles may change according
+to the project maintainer and project lead.
+
+Once the feature freeze has taken place, the release candidate(RC) will be
+validated by a number of steps, repeating when necessary. From
+building through to installing and running the image, try to follow
+documentation: [README.md](https://github.com/NetworkGradeLinux/mion/blob/dunfell/README.md)
+for building, then [Installing mion](https://docs.mion.io/latest/installing_mion/)
+from the documentation website. That way, documentation can be reviewed at the
+same time.
+
+> Maintainers of the engineering repos are generally responsible for any repo
+  documentation, and the documentation maintainers are responsible for
+  <https://docs.mion.io>. Documentation maintainers are to assist the
+  engineering team with any documentation when requested, if at all possible.
+
+- [ ] QA team or maintainer(s) of the QEMU bsp layer are to run and log the
+      automated runtime tests for QEMU, summarizing and reporting any failed
+      tests to the other engineers and the Project Manager.
+- [ ] For each [machine](https://github.com/NetworkGradeLinux/mion-docs/wiki/Mion-supported-switches)
+      in [meta-mion-bsp](https://github.com/NetworkGradeLinux/meta-mion-bsp),
+      build from a clean checkout for the applicable
+      [build configurations](https://docs.mion.io/latest/imagetypes/).
+
+TODO: create table of machines and supported image types
+
+> For qemux86-64 machine, only the following is to be built: 
+`-v qemu -m qemux86-64 -h host-onie:mion-image-onlpv1`
+
+If the build is successful, continue to the next phase. If it is not, notify
+project lead or project manager, address and patch the issue, report that it has
+been fixed, and continue. If working with a team, be sure to communicate any
+issues and changes to them.
+
+### Hardware and OS
+
+Now to check that the kernel and boot system are functional by installing and
+booting it on up!
+
+If you do not have access to physical hardware, ... (see todo below)
+
+TODO: This NEEDS to be filled in with: how to access the lab, how to request
+that a module needs to be plugged in, and how to check machine availability.
+
+**Hardware and Operating System Tests and Checks:**
+
+- [ ] Check that any required Kernel modules are installed and loaded
+- [ ] Check basic utilities *if* automated runtime testing is not
+      available. See list of utilities **NI of list and runtime test config**
+- [ ] Build image with [ptest](#package-tests) support with ptest-runner installed.
+- [ ] Follow [instructions](https://docs.mion.io/latest/installing_mion/) on how
+      to install image. Bare metal installs will require assistance from the
+      switch lab or support for a remote USB device.
+- [ ] Run ptest-runner, directing the output to `<VENDOR><MACHINE>.log` and
+      commit the file to
+      [mion-testing](https://github.com/NetworkGradeLinux/mion-testing), saving
+      to `<RELASE NAME>_ptests/`. If older log exists, replace. Review file for
+      any failed tests. If time permits, add `SUMMARY:` at top of log with a
+      list of failed tests.
+
+### Host
+
+
+
+### Guest
+
+
+### ONL and ONIE
+
+
 ### Documentation
-### Checklists
 
-**mion-docs**
-- [ ]
+**Documentation Tests and Checks:**
+- [ ] Check wiki for info that is appropriate to be carried over to `mion-docs` 
+- [ ] New features or changes are documented, changelog checked
+- [ ] Style-guide: Inclusive and supportive language, "mion" always lower case,
+      other company and project names capitalized correctly.
+- [ ] Links work correctly and point to appropriate target, and no "click here"
+- [ ] Markdown renders correctly in a browser
+- [ ] Docs for <docs.mion.io> render correctly with mkdocs and material theme
+- [ ] Markdown files checked with markdownlint
+- [ ] Accessibility checks used for <docs.mion.io>
+- [ ] Step through any instructions
+- [ ] Spelling and Grammar checked (It does not need to be perfect however)
+- [ ] Concise, but not vague or ambiguous
+- [ ] Doc site versioning is updated and waiting commit
+- [ ] Copyrights and Licenses are present and correct
 
 ## Links and Resources
+
 TODO: collect all the links from above and any addition resources
 
