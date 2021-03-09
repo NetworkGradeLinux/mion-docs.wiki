@@ -6,4 +6,4 @@
 |Edgecore|Wedge100BF-32X|x86_64|BF Tofino 1|1U 32x100Gb|2020.12|
 |Edgecore|Wedge100BF-65X|x86_64|BF Tofino 1|2U 65x100Gb|2020.12|
 |Delta|TN48M|ARM|  |   |WIP|
-|QEMU|vexpress-a9 |arm |-- | -- |WIP|
+|QEMU|qemux86-64|x86_64|--|--|2021.03|
