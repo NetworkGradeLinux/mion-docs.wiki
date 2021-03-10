@@ -79,8 +79,8 @@ primarily to check that images build.
 
 ### Reporting and Logging Results
 
-Test results should go into [mion-testing](https://github.com/NetworkGradeLinux/mion-testing). **-NI**
-TODO: permissions need to be changed and repo updated
+Test results should go into [mion-testing](https://github.com/NetworkGradeLinux/mion-testing).
+See the README in `mion-testing` for more information. 
 
 ### Testing and QA for Documentation
 
