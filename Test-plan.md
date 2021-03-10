@@ -24,7 +24,7 @@ Testing can be divided by:
 * [tests provided by the software that is included in mion](#package-tests)
 * [checks on the core functionality; seeing if things are behaving properly](#automated-runtime-tests)
 * [boot and hardware recognition; is the bootloader and kernel functioning?](#automated-runtime-tests)
-* [documentation/end user support; is information correct and understandable?](#documentation-and-qa-testing)
+* [documentation/end user support; is information correct and understandable?](#testing-and-qa-for-documentation)
 * [holistic tests](#release-candidate-testing)
 
 ## Tools, Concepts, and Procedures
