@@ -206,6 +206,14 @@ to discuss lab access and protocol.
       to `<RELASE NAME>_ptests/`. If older log exists, replace. Review file for
       any failed tests. If time permits, add `SUMMARY:` at top of log with a
       list of failed tests.
+- [ ] For ONLP based images check that the first boot sequences have occured by
+      checking dmesg
+- [ ] For ONLP based images run onlps and verify that the expected information is
+      returned. This will be very dependent on machine and what is plugged into the
+      machine.
+- [ ] For ONLP based images run onlpdump and verify that the expected information is
+      returned. This will be very dependent on machine and what is plugged into the
+      machine.
 
 ### Host
 
