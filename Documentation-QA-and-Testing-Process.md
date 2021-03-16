@@ -2,7 +2,6 @@
 
 ## Quick Checklist for Release Process
 
-**Documentation Tests and Checks:**
 - [ ] Check wiki for info that is appropriate to be carried over to `mion-docs` 
 - [ ] New features or changes are documented, changelog checked
 - [ ] Style-guide: Inclusive and supportive language, "mion" always lower case,
