@@ -185,8 +185,9 @@ issues and changes to them.
 
 ### Hardware and OS
 
-Now to check that the kernel and boot system are functional by installing and
-booting it on up!
+In general, the QA test plans for each platform will cover the following sections.
+Specific hardware will have hardware specific test plans. Please see the FIXME hardware 
+matrix for links to those specific test plans.
 
 If you do not have access to physical hardware, please contact project maintainers
 to discuss lab access and protocol.
