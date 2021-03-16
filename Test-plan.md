@@ -4,7 +4,7 @@
 
 Welcome to the mion Testing and Quality Assurance wiki!
 
-* Shortcut to checklists to assist in preparing for [release candidates](#release-candidate-testing)
+* Shortcut to checklists to assist in preparing for [release process](#release-candidate-testing)
 
 TODO: add summary of overall test plan
 
@@ -213,13 +213,13 @@ that a module needs to be plugged in, and how to check machine availability.
 
 Along with the general checks listed above,
 
-- [ ] Check that a guest container can be started
+- System boots with no error messages in the log
 - [ ] If possible, power cycle the host machine
 
 TODO: What additional checks are needed?
 
 ### Guest
-
+- Container guests are not tested as part of the release process
 
 ### ONL and ONIE
 
@@ -227,12 +227,16 @@ TODO: What additional checks are needed?
 
 - [ ] Check that `onlps` runs and reports accurately for the machine
 - [ ] Check that `onlpdump.py` runs and reports accurately
+- FIXME Add a test for onie tools when they are fixed
 
 ### P4
+- FIXME
 
 ### Stratum
+- FIXME run startum startup script and check the output
 
 ### Secure Boot
+- Secure boot is currently not tested as part of the release process
 
 ### Documentation
 
