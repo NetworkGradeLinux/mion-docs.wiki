@@ -188,10 +188,8 @@ issues and changes to them.
 Now to check that the kernel and boot system are functional by installing and
 booting it on up!
 
-If you do not have access to physical hardware, ... (see TODO below)
-
-TODO: This NEEDS to be filled in with: how to access the lab, how to request
-that a module needs to be plugged in, and how to check machine availability.
+If you do not have access to physical hardware, please contact project maintainers
+to discuss lab access and protocol.
 
 **Hardware and Operating System Tests and Checks:**
 
