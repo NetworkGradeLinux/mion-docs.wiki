@@ -206,20 +206,12 @@ to discuss lab access and protocol.
       to `<RELASE NAME>_ptests/`. If older log exists, replace. Review file for
       any failed tests. If time permits, add `SUMMARY:` at top of log with a
       list of failed tests.
-- [ ] For ONLP based images check that the first boot sequences have occured by
-      checking dmesg
-- [ ] For ONLP based images run onlps and verify that the expected information is
-      returned. This will be very dependent on machine and what is plugged into the
-      machine.
-- [ ] For ONLP based images run onlpdump and verify that the expected information is
-      returned. This will be very dependent on machine and what is plugged into the
-      machine.
 
 ### Host
 
 Along with the general checks listed above,
 
-- System boots with no error messages in the log
+- [ ] System boots with no error messages in the log (dmesg)
 - [ ] If possible, power cycle the host machine
 
 TODO: What additional checks are needed?
@@ -231,8 +223,14 @@ TODO: What additional checks are needed?
 
 **ONL and ONIE Tests and Checks:**
 
-- [ ] Check that `onlps` runs and reports accurately for the machine
-- [ ] Check that `onlpdump.py` runs and reports accurately
+- [ ] For ONLP based images check that the first boot sequences have occured by
+      checking dmesg
+- [ ] For ONLP based images run onlps and verify that the expected information is
+      returned. This will be very dependent on machine and what is plugged into the
+      machine.
+- [ ] For ONLP based images run onlpdump and verify that the expected information is
+      returned. This will be very dependent on machine and what is plugged into the
+      machine.
 - FIXME Add a test for onie tools when they are fixed
 
 ### P4
