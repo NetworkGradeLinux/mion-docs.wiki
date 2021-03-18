@@ -1,14 +1,18 @@
-* Releases
-  * 2021.03 Release Notes
-* Mion references
-  * Supported switches
-  * Secure boot
-* Process Docs
-  * Bug logging and triage
-  * Release Process
-  * Test plan
-  * Style guide
-* Meetings
-  * Docs meeting minutes
+* **[Releases](Releases)**
+  * [2021.03 Release Notes](2021.03-Release-Notes)
+* **Mion references**
+  * [Supported switches](mion-supported-switches)
+  * [UEFI Secure boot](UEFI-Secure-Boot)
+* **Process Docs**
+  * [Bug logging and triage](Bug-logging-and-triage-process)
+  * [Git Workflow](Git-Workflow)
+  * [Test plan](Test-plan)
+  * [Style guide](Style-guide)
+  * [Release Process](Release-process)
+  * [Documentation QA](Documentation-QA-and-Testing-Process)
+* **[Public Meetings](Public-meetings-overview)**
+  * [Bug triage minutes](Bug-triage-minutes)
+  * [Engineering sync](Engineering-sync-minutes)
+  * [Docs meeting minutes](Docs-meeting-minutes)
 
 
