@@ -11,6 +11,7 @@
   * [Style guide](Style-guide)
   * [Release Process](Release-process)
   * [Documentation QA](Documentation-QA-and-Testing-Process)
+  * [Documentation Maintenance](Documentation-Maintenance-Overview)
 * **[Public Meetings](Public-meetings-overview)**
   * [Bug triage minutes](Bug-triage-minutes)
   * [Engineering sync](Engineering-sync-minutes)
