@@ -4,14 +4,10 @@
 
 Welcome to the mion Testing and Quality Assurance wiki!
 
-* Shortcut to checklists to assist in preparing for [release process](#release-process-testing)
-
 FIXME: add summary of overall test plan
 
 Scripts, configuration files, and test results will be available in
-[mion-testing](https://github.com/NetworkGradeLinux/mion-testing). Did you Write
-something to assist with testing that may help other mion developers? Open a
-pull request there!
+[mion-testing](https://github.com/NetworkGradeLinux/mion-testing) (pull requests welcome!)
 
 > Some elements, such as scripts or linked content, may still need
   implementation. Such cases will be followed with **-NI** for
@@ -83,14 +79,14 @@ See the README in `mion-testing` for more information.
 
 ## Release Process Testing
 
-**See [Release Process](https://github.com/NetworkGradeLinux/mion-docs/wiki/Release-process)for general release information.**
+**See [Release Process](https://github.com/NetworkGradeLinux/mion-docs/wiki/Release-process) for general release information.**
 
 In the future, it is likely that much of the testing will be managed by a
 dedicated QA team. Currently, the responsibility falls to the maintainers of
 each repository. However, responsibilities and roles may change according
 to the project maintainer and project lead.
 
-Once the feature freeze has taken place, the release candidate(RC) will be
+Once the feature freeze has taken place, builds will be
 validated by a number of steps, repeating when necessary.
 
 - [ ] QA team or maintainer(s) of the QEMU bsp layer are to run and log the
@@ -174,4 +170,3 @@ TODO: What additional checks are needed?
 ## Links and Resources
 
 TODO: collect all the links from above and any addition resources
-
