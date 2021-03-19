@@ -1,31 +1,7 @@
 # mion QA and Test Plan 
 
-**Please communicate with team when you are editing this file**
-
-Welcome to the mion Testing and Quality Assurance wiki!
-
-FIXME: add summary of overall test plan
-
 Scripts, configuration files, and test results will be available in
 [mion-testing](https://github.com/NetworkGradeLinux/mion-testing) (pull requests welcome!)
-
-> Some elements, such as scripts or linked content, may still need
-  implementation. Such cases will be followed with **-NI** for
-  **Needs Implementation**. This document should also be checked regularly for
-  the most up to date information.
-
-
-Testing can be divided by:
-
-* [tests provided by the software that is included in mion](#package-tests)
-* [checks on the core functionality; seeing if things are behaving properly](#automated-runtime-tests)
-* [boot and hardware recognition; is the bootloader and kernel functioning?](#automated-runtime-tests)
-* [holistic tests](#release-process-testing)
-
-## Tools, Concepts, and Procedures
-
-TODO: Add table/matrix to compare the different testing methods and what they
-provide
 
 ### Package Tests
 
@@ -66,6 +42,8 @@ requires a number of additional steps and resources, see
 It is also possible, using the python unittest framework, to create 
 additional tests.
 
+FIXME how are these run???????
+
 ### Continuous Integration
 
 TODO: Outline of our CI setup and links to GH CI information. Ideally tests can
@@ -80,11 +58,6 @@ See the README in `mion-testing` for more information.
 ## Release Process Testing
 
 **See [Release Process](https://github.com/NetworkGradeLinux/mion-docs/wiki/Release-process) for general release information.**
-
-In the future, it is likely that much of the testing will be managed by a
-dedicated QA team. Currently, the responsibility falls to the maintainers of
-each repository. However, responsibilities and roles may change according
-to the project maintainer and project lead.
 
 Once the feature freeze has taken place, builds will be
 validated by a number of steps, repeating when necessary.
@@ -102,19 +75,7 @@ TODO: create table of machines and supported image types
 > For qemux86-64 machine, only the following is to be built: 
 `-v qemu -m qemux86-64 -h host-onie:mion-image-onlpv1`
 
-If the build is successful, continue to the next phase. If it is not, notify
-project lead or project manager, address and patch the issue, report that it has
-been fixed, and continue. If working with a team, be sure to communicate any
-issues and changes to them.
-
 ### Hardware and OS
-
-In general, the QA test plans for each platform will cover the following sections.
-Specific hardware will have hardware specific test plans. Please see the FIXME hardware 
-matrix for links to those specific test plans.
-
-If you do not have access to physical hardware, please contact project maintainers
-to discuss lab access and protocol.
 
 **Hardware and Operating System Tests and Checks:**
 
