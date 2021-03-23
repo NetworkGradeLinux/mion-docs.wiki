@@ -10,6 +10,8 @@
 - mion
 - meta-mion
 - meta-mion-bsp
+- meta-mion-sde
+- meta-mion-stratum
 - mion-ci
 - mion-docs
 
