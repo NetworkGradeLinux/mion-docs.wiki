@@ -20,6 +20,28 @@ See Template Below. Minutes are organized with most recent meeting on top.
 ### TODO
 
 --------------------------------------------------------------------------------
+
+## 2021-03-24
+
+### Attending
+Niamh Mc, John T, Beth F, Gawen D, Kat P, Sinead R
+
+### Minutes
+John T (retrospectively)
+
+### Project Manager
+Niamh 
+
+### Notes
+Discussed plan to get the release out by the final deadline of next Monday (29th)
+- John/Beth/Gawen to look into potential regression issue with Barefoot SDE
+- John to contact Max from ONF to see if he can provide insight into the current Stratum issues
+  - If Stratum code is not fixed by EoD on thursday, Beth has agreed to release without it 
+- Minimal testing to be completed on friday - on available hardware - and test to be added to the test plan
+- Documentation to be completed (best effort) Thursday/Friday
+- Kat is going to move the notes from the backlog into a single checklist
+
+--------------------------------------------------------------------------------
 Date: 2021-03-10
 Attending: Katrina Prosise, Gawen Davey, Niamh McNally, John Toomey, Eilís Flanagan, Steve Noble.
 
