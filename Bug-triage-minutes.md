@@ -42,31 +42,36 @@ Discussed plan to get the release out by the final deadline of next Monday (29th
 - Kat is going to move the notes from the backlog into a single checklist
 
 --------------------------------------------------------------------------------
-Date: 2021-03-10
-Attending: Katrina Prosise, Gawen Davey, Niamh McNally, John Toomey, Eilís Flanagan, Steve Noble.
+## 2021-03-10
 
-Opens:         Barefoot SDE 9.4.0
-                     Barefoot SDE not starting in 9.3.0
-Blocked:       Test plan and documentation QA process need review
-                     Busybox and extra utils: Friday morning John and
-Eilís to review
-In Progress: Copyright footers: Minor formatting issues. In for review soon.
-                     Stratum build: Binary install. Meeting with Max
-from ONF to discuss.
-                     SDE 9.4.0: Eilís reviewing Gawen's branch. Expect
-Thursday afternoon.
-                     platform scripts and MION_BUILD_ID. Expect EOD.
-TODO:  onlpdump not starting. Kat and Eilís
-            CONTRIBUTING.md: Kat will work on it.
+### Attending: 
+Katrina Prosise, Gawen Davey, Niamh McNally, John Toomey, Eilís Flanagan, Steve Noble.
 
-Release Candidate: Feature freeze is on the 16th.
-                                QA starts the 18th.
-                                Release on the 24th or 25th.
+### Notes
+Opens:         
+- Barefoot SDE 9.4.0
+- Barefoot SDE not starting in 9.3.0
+Blocked:       
+- Test plan and documentation QA process need review
+- Busybox and extra utils: Friday morning John and Eilís to review
+In Progress:
+- Copyright footers: Minor formatting issues. In for review soon.
+- Stratum build: Binary install. Meeting with Max from ONF to discuss.
+- SDE 9.4.0: Eilís reviewing Gawen's branch. Expect Thursday afternoon. platform scripts and MION_BUILD_ID. Expect EOD.
 
+### TODO:
+- onlpdump not starting. Kat and Eilís CONTRIBUTING.md: Kat will work on it.
+
+Release Candidate:
+- Feature freeze is on the 16th.
+- QA starts the 18th.
+- Release on the 24th or 25th.
 
 Release process:
 https://github.com/NetworkGradeLinux/mion-docs/wiki/Release-process
 Test Plan/QA doc: https://github.com/NetworkGradeLinux/mion-docs/wiki/Test-plan
+
+--------------------------------------------------------------------------------
 
 ## 2021-02-10
 
