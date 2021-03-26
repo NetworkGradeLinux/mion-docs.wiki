@@ -98,7 +98,7 @@ TODO: create table of machines and supported image types
 Along with the general checks listed above,
 
 - [ ] System boots with no error messages in the log (dmesg)
-- [ ] Check for failed systemd services using systemctl
+- [ ] Check for failed systemd services using systemctl ```systemctl list-units --failed```
 - [ ] If possible, power cycle the host machine
 
 TODO: What additional checks are needed?
