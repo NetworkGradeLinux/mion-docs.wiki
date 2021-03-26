@@ -102,10 +102,7 @@ Along with the general checks listed above,
 
 TODO: What additional checks are needed?
 
-### Guest
-- Container guests are not tested as part of the release process
-
-### ONL and ONIE
+### ONLP and ONIE
 
 **ONL and ONIE Tests and Checks:**
 
@@ -117,17 +114,23 @@ TODO: What additional checks are needed?
 - [ ] For ONLP based images run onlpdump and verify that the expected information is
       returned. This will be very dependent on machine and what is plugged into the
       machine.
-- FIXME Add a test for onie tools when they are fixed
 
-### P4
-- FIXME
+### ONIE
+- [ ] Test the ONIE installer using `onie-nos-install`
+- TODO Add a test for ONIE tools when they have been fixed
+  - TODO check that we can read the ONIE version info
+  - TODO check that we can reboot into a given ONIE mode from within the OS
+
+
+### Barefoot SDE
+- TODO
 
 ### Stratum
-- FIXME run startum startup script and check the output
+- TODO
 
-### Secure Boot
-- Secure boot is currently not tested as part of the release process
+### Out of scope for release testing
+- Secure boot is currently not currently tested
+- Container guests are not currently tested
 
 ## Links and Resources
-
 TODO: collect all the links from above and any addition resources
