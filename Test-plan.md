@@ -98,13 +98,14 @@ TODO: create table of machines and supported image types
 Along with the general checks listed above,
 
 - [ ] System boots with no error messages in the log (dmesg)
+- [ ] Check for failed systemd services using systemctl
 - [ ] If possible, power cycle the host machine
 
 TODO: What additional checks are needed?
 
-### ONLP and ONIE
+### ONLP
 
-**ONL and ONIE Tests and Checks:**
+**ONLP Tests and Checks:**
 
 - [ ] For ONLP based images check that the first boot sequences have occured by
       checking dmesg
@@ -116,6 +117,7 @@ TODO: What additional checks are needed?
       machine.
 
 ### ONIE
+
 - [ ] Test the ONIE installer using `onie-nos-install`
 - TODO Add a test for ONIE tools when they have been fixed
   - TODO check that we can read the ONIE version info
