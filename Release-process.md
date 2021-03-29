@@ -37,6 +37,7 @@
 - Create and push an annotated tag containing the release notes to the repos listed above
 - Create a "Release" on the top level mion repo, using the new tag and paste in the same release notes 
   - It might be necessary to slightly change the formatting of the release notes here as they will be rendered as Markdown, e.g. bullet lists
+- Release notes added to the wiki under the `Releases` section - this should include a list of the changes per repo since the last release which can be generated using the script in the [mion-ci repo](https://github.com/NetworkGradeLinux/mion-ci)
 - Release announcement by email to interested parties and notification in Slack
 
 #### Format for annotated tags and GitHub release text
