@@ -16,7 +16,7 @@
 
 # Release checklist - gating criteria
 1. All submodules have been updated recently 
-1. DISTRO_VERSION and DISTRO_NAME have been bumped in meta-mion (see note on release names below) 
+1. DISTRO_VERSION have been bumped in meta-mion (see note on release names below) 
 1. Latest CI run passing [CI Actions](https://github.com/APS-Networks/mion-ci/actions)
 1. Smoke test is performed and passing (see below) on all available platforms
 1. All issues tagged for this release milestone have been closed or removed [mion project board](https://github.com/orgs/NetworkGradeLinux/projects/1)
