@@ -21,7 +21,7 @@
 1. Smoke test is performed and passing (see below) on all available platforms
 1. All issues tagged for this release milestone have been closed or removed from the [mion project board](https://github.com/orgs/NetworkGradeLinux/projects/1)
 1. All new bugs have been triaged (important unresolved bugs must be tracked in the Errata of the release): [mion project board](https://github.com/orgs/NetworkGradeLinux/projects/1) and [issues not in the project board](https://github.com/search?q=no%3Aproject+type%3Aissue+state%3Aopen+repo%3ANetworkGradeLinux%2Fmion+repo%3ANetworkGradeLinux%2Fmeta-mion+repo%3ANetworkGradeLinux%2Fmeta-mion-bsp+repo%3ANetworkGradeLinux%2Fmeta-mion-sde++repo%3ANetworkGradeLinux%2Fmion-docs+repo%3ANetworkGradeLinux%2Fmion-ci&type=issues) (NOTE: make sure to update query to include any new repos)
-1. No outstanding merge requests (release repos and docs, CI, etc.) [Query here](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+user%3AAPS-Networks)
+1. No [outstanding merge requests](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+user%3AAPS-Networks) (release repos and docs, CI, etc.)
 1. Documentation has been updated and copyright/licenses checked
 1. Release notes have been created and reviewed (see format below)
 
