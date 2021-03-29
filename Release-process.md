@@ -45,4 +45,4 @@
 1. *Notable bug fixes*
 1. *Errata of known issues*
 1. (if required) *Breaking changes and update instructions*
-Fixes, issues and anywhere else where possible, should point to an issue in the GitHub project board, e.g. (meta-mion#123)
+- Fixes, issues and anywhere else where possible, should point to an issue in the GitHub project board, e.g. (meta-mion#123)
