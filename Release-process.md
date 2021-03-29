@@ -19,7 +19,7 @@
 1. DISTRO_VERSION have been bumped in meta-mion (see note on release names below) 
 1. Latest CI run passing [CI Actions](https://github.com/APS-Networks/mion-ci/actions)
 1. Smoke test is performed and passing (see below) on all available platforms
-1. All issues tagged for this release milestone have been closed or removed [mion project board](https://github.com/orgs/NetworkGradeLinux/projects/1)
+1. All issues tagged for this release milestone have been closed or removed from the [mion project board](https://github.com/orgs/NetworkGradeLinux/projects/1)
 1. All new bugs have been triaged (important unresolved bugs must be tracked in the Errata of the release) [mion project board](https://github.com/orgs/NetworkGradeLinux/projects/1)
 1. No outstanding merge requests (release repos and docs, CI, etc.) [Query here](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+user%3AAPS-Networks)
 1. Documentation has been updated and copyright/licenses checked
