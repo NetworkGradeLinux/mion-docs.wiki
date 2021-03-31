@@ -1,4 +1,3 @@
-# Release process
 * The mion project follows a quarterly release cycle, with releases targeting December, March, June and September
 * The development process consists of 10(ish) weeks of development work followed by a feature freeze after which only code that is fixing a specific issue or but will be merged
 * Releases are named <yocto_branch>-\<year>.\<month>, for example `dunfell-2020.12`
