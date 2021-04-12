@@ -42,6 +42,19 @@ For all documents, be concise. Consider the following suggestion:
 **Delete all you can while retaining the statement's meaning and also avoiding
 ambiguity and vagueness.**
 
+## Lists
+
+When providing a list of points, use the one most appropriate for the purpose:
+
+* For information where order is irrelevant **and** you will not need to refer
+to individual points, use bulleted lists, such as this one
+
+* In cases where there is a sequential order that needs to be followed, such
+as for instruction steps, use numbered lists
+
+* If order does not matter, but you will need to reference the points or otherwise
+draw attention to each one separately, use letters.
+
 ## Inclusivity and Supporting Diversity
 
 Some language can have negative, hurtful, or otherwise biased/discriminatory
