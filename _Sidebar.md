@@ -8,7 +8,7 @@
   * [Bug logging and triage](Bug-logging-and-triage-process)
   * [Git Workflow](Git-Workflow)
   * [Test plan](Test-plan)
-  * [Style guide](Style-guide)
+  * [Style and Communication Guide](Style-and-Communication-Guide)
   * [Release Process](Release-process)
   * [Documentation QA](Documentation-QA-and-Testing-Process)
   * [Documentation Maintenance](Documentation-Maintenance-Overview)
