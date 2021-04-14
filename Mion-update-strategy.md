@@ -11,6 +11,7 @@ The purpose of this document is to outline the update strategy for systems runni
 - OPTIONALLY - If the frequency of these updates are too slow we can provide instructions on how to do the submodule updates to the end user
 
 #### ISSUES
+- How to handle configs and user files which will get blown away with each update
 - Upstream updates (and potentially security fixes) are delayed by up to a month
 - Changing any part of the system requires a full reinstall using ONIE
 
