@@ -9,7 +9,7 @@ packagegroup-dev-mion can be added to the IMAGE_INSTALL in a specific image, suc
 `IMAGE_INSTALL += " packagroup-dev-mion"`
 
 ### Notes
-- Adding packagegrou-dev-mion to a mion image adds a large number of packages to the resulting build so it may significantly increase both the compilation time and resulting image size. 
+- Adding packagroup-dev-mion to a mion image adds a large number of packages to the resulting build so it may significantly increase both the compilation time and resulting image size. 
 - As the image is a lot bigger the ONIE install can take a long time to complete as it extracts the image to disk - this can appear to be hung as the operation may take a long time to complete, depending on the hardware.
 - This packagegroup enables `debug-tweaks` by default which sets a blank `root` password so this images should not be used in production
 
