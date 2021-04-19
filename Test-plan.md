@@ -20,7 +20,7 @@ be done whenever possible for packages that add important functionality; i.e.
  target. To enable them, add the following to `local.conf`:
 
 ```shell
-EXTRA_IMAGE_FEATURES += "ptest-pkgs"
+EXTRA_IMAGE_FEATURES += " ptest-pkgs"
 IMAGE_INSTALL_append = "ptest-runner"
 ```
 
