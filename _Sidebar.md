@@ -3,6 +3,7 @@
   * [2021.03 Release Notes](2021.03-Release-Notes)
 * **Mion references**
   * [Supported switches](mion-supported-switches)
+  * [Update strategy](Mion-update-strategy)
   * [Development images](https://github.com/NetworkGradeLinux/mion-docs/wiki/Development-images)
   * [UEFI Secure boot](UEFI-Secure-Boot)
 * **Process Docs**
