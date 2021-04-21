@@ -1,5 +1,3 @@
-# Automated testing
-
 Scripts, configuration files, and test results will be available in
 [mion-testing](https://github.com/NetworkGradeLinux/mion-testing) (pull requests welcome!)
 
