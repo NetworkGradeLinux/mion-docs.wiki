@@ -1,5 +1,3 @@
-# Release Test Plan
-
 *NOTE: This document it is not static and is likely to change and evolve over time.*
 
 **See [Release Process](https://github.com/NetworkGradeLinux/mion-docs/wiki/Release-process) for general release information.**
