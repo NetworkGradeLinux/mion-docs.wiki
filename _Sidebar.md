@@ -9,14 +9,13 @@
 * **Process Docs**
   * [Bug logging and triage](Bug-logging-and-triage-process)
   * [Git Workflow](Git-Workflow)
+  * [Automated testing](Automated-testing)
   * [Release Test plan](Release-Test-plan)
-  * [Style and Communication Guide](Style-and-Communication-Guide)
   * [Release Process](Release-process)
+  * [Style and Communication Guide](Style-and-Communication-Guide)
   * [Documentation QA](Documentation-QA-and-Testing-Process)
   * [Documentation Maintenance](Documentation-Maintenance-Overview)
 * **[Public Meetings](Public-meetings-overview)**
   * [Bug triage minutes](Bug-triage-minutes)
   * [Engineering sync](Engineering-sync-minutes)
   * [Docs meeting minutes](Docs-meeting-minutes)
-
-
