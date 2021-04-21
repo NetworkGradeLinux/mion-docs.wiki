@@ -1,35 +1,20 @@
-# *\*WIP\** Mion update strategy *\*WIP\**
+# Mion update strategy
 
 The purpose of this document is to outline the update strategy for systems running mion in order to
 - ensure mion and upstream Yocto and OpenEmbedded security updates can be applied to system with in a timely manner (security)
 - allow end users to deploy updated versions of they applications to the system (application updates)
 
 ## 1. Simple update strategy using ONIE
-- NGL project updates all upstream repos (submodules) at a predefined interval, validates a build and smoke tests an image
-  - suggest that maybe once a month might be a good start as there is an overhead associated with this
-- End users can watch for the submodule update commit, build an updated image and deploy using ONIE
-- OPTIONALLY - If the frequency of these updates are too slow we can provide instructions on how to do the submodule updates to the end user
+In the interest of keeping things as simple as possible at the moment the only currently supported update mechanism for mion is by building from the most recent sources and installing an updated image using ONIE.
 
-#### ISSUES
-- How to handle configs and user files which will get blown away with each update
-- Upstream updates (and potentially security fixes) are delayed by up to a month
+Support for the Mender update mechanism has been removed as it was complex to maintain and was not being used.
+
+The NGL project maintainers will updates all mion upstream repos (submodules) once per week, usually on a Monday, and verify that the images build correctly as expected in CI. Users can watch for the submodule update commit, build an updated image and deploy using ONIE. If this update frequency is too slow it is possible for the end users to update their own submodules and build from sources.
+
+### ISSUES
+- There is currently no mechanism for saving state or configs on the machine
+- Upstream updates (and potentially security fixes) are delayed by up to a week
 - Changing any part of the system requires a full reinstall using ONIE
 
-#### TODO 
-- Pick an update frequency 
-- Put a schedule in place for updating the submodules and testing on a system before pushing the change
-
-## 2. System update using ONIE and IPK package feeds
-- Initial install done by building and installing using ONIE
-- System is configured to use package updates - potentially disabled by default
-- Updated packages are provided at a known location - packages.networkgradelinux.or maybe?
-- End user can use the provided package feed, rsync it locally or build it locally
-- Package feed is built and deployed regularly (automatically?) - maybe weekly?
-
-#### ISSUES
-- There is considerable overhead in managing this
-- IPKs do not manage dependencies - each package that has been updated has to be done manually
-- Building packages per system will not scale - packages must be shared per architecture
-
-#### TODO
-- Define what gets built (world?) and where it gets deployed
+## 2. System update using ONIE and IPK package feeds \*WIP\*
+It is our intention to extend the scenario outlined above by enabling users to update parts of the system using a standard package manager (currently opkg/ipk) however this is [currently WIP](https://github.com/NetworkGradeLinux/mion/issues/117).
