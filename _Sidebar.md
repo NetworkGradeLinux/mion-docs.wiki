@@ -9,7 +9,7 @@
 * **Process Docs**
   * [Bug logging and triage](Bug-logging-and-triage-process)
   * [Git Workflow](Git-Workflow)
-  * [Test plan](Test-plan)
+  * [Release Test plan](Release-Test-plan)
   * [Style and Communication Guide](Style-and-Communication-Guide)
   * [Release Process](Release-process)
   * [Documentation QA](Documentation-QA-and-Testing-Process)
