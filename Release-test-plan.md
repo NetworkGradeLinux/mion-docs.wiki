@@ -8,39 +8,44 @@ for general release information.
 
 ## Scope of testing
 
-This test plan outlines the (mostly) manual testing that is done prior
-to releases. For CI/automated testing, see
+This test plan outlines the (mostly) manual testing that is done prior to releases. 
+
+For CI/automated testing, see
 [automated testing](Automated-testing.md).
+
+The following systems are out of scope for this testing:
+- Secure boot
+- Container runtime and guests
 
 ### Reference switches
 
-The mion project currently has three switches it is using as hardware references.
-Board Support Packs (BSPs) are provided for a
-[number of other switches](mion-supported-switches.md) but the reference
-switches are the main hardware platforms used by for development, testing and
-validation.
-
-TODO: Should we list the reference switches?
+Board Support Packs (BSPs) are provided for a number of other switches outlined in the
+[mion supported switches](mion-supported-switches.md). Several of the switches on the page
+are marked as reference switches, meaning that they are the main hardware platforms used 
+for development, testing and validation by the project.
 
 ### Expected outcome of testing
 
-TODO: I think we could expand a bit here, but will need to brainstorm specifics.
-As we work through the test process outlined below, new or unexpected issues are
-logged to GitHub. As such:
+Release testing is intended to find and log or fix any new bugs or regressions which might not have
+otherwise been noticed during the development cycle. Due to the nature of the system being
+developed, most of these tests will need to be completed manually. The resulting bugs/regressions
+will need to be either fixed (if relatively trivial) or logged and triaged, if necessary. 
 
-- Log issues directly to the associated GitHub repo and add them to the "TODO"
-column of the
-[mion project board](https://github.com/orgs/NetworkGradeLinux/projects/1) --
-failure to do so will mean that it might be missed!
+Before logging any bugs/regressions, make sure that there a issue doesnt already exist in any
+of the GitHub repos. FIXME add a link to the query here
+
+- If it is clear where in the code the issue is, log it directly to the correct GitHub repo and
+add the issue to the "TODO" column of the
+[mion project board](https://github.com/orgs/NetworkGradeLinux/projects/1)
 
 - If you're not clear where the issue belongs, use the
 [bug/feature template](https://github.com/NetworkGradeLinux/mion/issues/new/choose)
-and it will triaged by the team.
+and it will triaged by the team
 
-### Out of scope
+All new issues will have to be triaged prior to the release process and either closed, fixed or 
+added to the errata, as required. 
 
-- Secure boot
-- Container runtime and guests
+---
 
 ## 1. Build process and OS
 
