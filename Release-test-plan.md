@@ -54,22 +54,31 @@ any instructions in the docs are correct.
 
 ### A. Build and install
 
-- [ ] Walk through the
+These tests are intended to check that the main documentation is correct and 
+can be used to create a valid image which can be flashed to a switch and will
+boot up.
+
+#### Getting Started Guide
+
+- [ ] Walk through the steps outlined in the
   [Getting Started Guide](https://docs.mion.io/latest/getting-started/) and 
   verify that an ONIE image is created
 
 #### ONIE
 
-- [ ] Boot the test system (reference switch) into ONIE and install the
+Using one of the reference switches:
+
+- [ ] Boot the test system (reference switch) into ONIE* and install the
 image using `onie-nos-install <image_url>`
+- [ ] Verify that the install completes sucessfully and reboots
+- [ ] Verify that the GRUB boot menu entry is correct and boots
+
+\* NOTE: It is expected that the ONIE version installed is relatively recent
+
 - TODO Add a test for ONIE tools when they have been fixed
 - TODO check that we can read the ONIE version info
 
-### B. Boot smoke/ptest image
-
-- TODO
-
-### C. Mion OS
+### B. Mion OS
 
 TODO: Some of these can be done with the Automated Runtime Testing, and as such
 should likely be moved.
@@ -80,6 +89,13 @@ should likely be moved.
 - [ ] TODO: What additional checks are needed?
 
 ## 2. ptest
+
+FIXME - this all needs to be cleaned up
+- what is the point of these tests - what are they trying to achieve
+- where to get these images
+- how to flash them
+- how to run the tests
+- what is the expected outcome
 
 - [ ] Check basic utilities *if* automated runtime testing is not
       available. See list of utilities **TODO: list any runtime test config**
@@ -101,7 +117,8 @@ should likely be moved.
 - [ ] Check for ONLP errors in the boot sequence with `dmesg`
 - [ ] Run `onlps` and/or `onlpdump` and verify that the output is correct (per machine)
 
-### 2. TODO
+### 2. TODO 
+FIXME - other than ONLP, what can we test?
 
 ## 4. Application / SDE testing
 
