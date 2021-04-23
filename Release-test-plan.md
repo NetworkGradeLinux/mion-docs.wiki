@@ -80,13 +80,16 @@ image using `onie-nos-install <image_url>`
 
 ### B. Mion OS
 
-TODO: Some of these can be done with the Automated Runtime Testing, and as such
-should likely be moved.
+These tests are intended to check that the system boots correctly and that the
+OS itself is working correctly with no new or unexpected issues:
 
 - [ ] System boots with no error messages in the log (dmesg)
 - [ ] Check for failed systemd services using systemctl `systemctl list-units --failed`
 - [ ] Power cycle the switch and confirm that there are no unexpected errors
 - [ ] TODO: What additional checks are needed?
+
+TODO: Some of these can be done with the Automated Runtime Testing, and as such
+should likely be moved.
 
 ## 2. ptest
 
@@ -117,7 +120,8 @@ FIXME - this all needs to be cleaned up
 - [ ] Check for ONLP errors in the boot sequence with `dmesg`
 - [ ] Run `onlps` and/or `onlpdump` and verify that the output is correct (per machine)
 
-### 2. TODO 
+### 2. TODO
+
 FIXME - other than ONLP, what can we test?
 
 ## 4. Application / SDE testing
