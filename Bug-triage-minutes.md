@@ -21,6 +21,34 @@ See Template Below. Minutes are organized with most recent meeting on top.
 
 --------------------------------------------------------------------------------
 
+## 2021-04-21
+
+### Niamh Mc, John T, Gawen D, Katrina P
+
+### John T
+
+### Niamh Mc
+
+### Notes
+- NMN - any new bugs:
+	- JT new feature request to add a 'mion' user account added to the backlog - next release
+- GD has no opens
+	
+### Blocked
+- All blocked items have dependencies in progress
+
+
+### In Progress
+- KP not sure when the Run Time Tests should be run - check with Eilís Ní F
+- KP not sure how logging will work - check with Eilís Ní F
+
+### TODO 
+- KP discusses new documentation requirements
+- KP discusses mion-testing#3 issue - testing tools and utilities
+- KP to book a meeting with JT to start setting up GitHub Actions automation
+
+--------------------------------------------------------------------------------
+
 ## 2021-03-24
 
 ### Attending
