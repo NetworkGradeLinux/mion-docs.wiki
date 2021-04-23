@@ -21,13 +21,17 @@ See Template Below. Minutes are organized with most recent meeting on top.
 
 --------------------------------------------------------------------------------
 
-## 2021-04-21
+## Date
+2021-04-21
 
-### Niamh Mc, John T, Gawen D, Katrina P
+### Attending
+Niamh Mc, John T, Gawen D, Katrina P
 
-### John T
+### Minutes
+John T
 
-### Niamh Mc
+### Project Manager
+Niamh Mc
 
 ### Notes
 - NMN - any new bugs:
