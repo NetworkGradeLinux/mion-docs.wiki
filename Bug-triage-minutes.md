@@ -21,8 +21,7 @@ See Template Below. Minutes are organized with most recent meeting on top.
 
 --------------------------------------------------------------------------------
 
-## Date
-2021-04-21
+## 2021-04-21
 
 ### Attending
 Niamh Mc, John T, Gawen D, Katrina P
