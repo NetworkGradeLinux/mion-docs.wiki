@@ -23,13 +23,34 @@ CONs
 - More complex to use on its own (lacks the abstraction/functionality of something like docker)
 - requires additional packages to be installed which increases build time and rootfs size (go gcc runc git etc.)
 
+
 2. docker
+The de-facto standard in modern container runtime - working (installs and runs) recipe in meta-virt
+
+PROs
+- ubiquitous, well understood, massive ecosystem - might be expected
+- seems to work out of the box to install and run containers from a registry
+
+CONs
+- security? leverages lots of third party stuff that we have no control over
+- possibly a number of bugs to fix - not sure how well it'll integrate with Mion
+
 
 3. kubernetes (k8s)
+Built on the same technologies bit (AFAIK) is intended for a different use case -
+- appears to build and install out of the box from meta-virt but i didnt test that it actually works
 
-4. k3s
+TODO
+- test that it actually works
+- compare and contrast with docker (and other options)
 
-5. podman
+
+4. podman
+
+
+5. k3s - lightweight Kubernetes 
+
+- in meta-virt but not in dunfell branch - would require backporting and maintaining or wait till we have a new lts branch
 
 
 **Next Steps**
