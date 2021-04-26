@@ -56,4 +56,10 @@ TODO
 
 # Next Steps
 
-asdf
+It is clear that we need to move away from the current container implementation as it is unmaintainable and not fit for purpose.
+
+Without clear direction from the community on which of the potential solutions might meet their needs it is difficult to make a call as to which solution we should build into mion. It is also possible that we need to build and maintain multiple solutions if this is the expectation.
+
+1. solicit feedback from the community and partners - if they intend to use containers, which one(s) meet their needs and why?
+
+2. based on the most popular solution(s) - we will need to start estimating the work involved in removing the current container runtime and replacing it with something else 
