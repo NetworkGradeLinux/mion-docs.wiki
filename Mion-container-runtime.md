@@ -8,11 +8,14 @@ The container solution present Mion is an custom built, proof of concept stack i
 - It is currently unmaintained (no commits during the last 3 release cycles) and would be extremely difficult to maintain or extend, considering the way it was implemented and given the projects priorities and limited resources
 - The custom built containers are a mess - containing a full root file systems (not lightweight containers) including GRUB and a kernel
 
+
 # Potential Technical Solutions
 
 Yocto has a number of container solutions available through meta-virtualisation which are maintained upstream and might be used to replace the current solution. Each of these solutions has a different set of PROs and CONs, and might be used in different situations.
 
-## 1. containerd 
+
+## 1. containerd
+
 - core service and software system used by docker and others to provide container functionality in modern linux systems but
 - not clear if it supports container networking out of the box (forgot to test this)
 
@@ -26,6 +29,7 @@ CONs
 
 
 ## 2. docker
+
 The de-facto standard in modern container runtime - working (installs and runs) recipe in meta-virt
 
 PROs
@@ -38,6 +42,7 @@ CONs
 
 
 ## 3. kubernetes (k8s)
+
 Built on the same technologies bit (AFAIK) is intended for a different use case -
 - appears to build and install out of the box from meta-virt but i didnt test that it actually works
 
@@ -47,6 +52,10 @@ TODO
 
 
 ## 4. podman
+
+Similar technology to docker but a slightly different implementation
+
+- appears to build and install from meta-virt but did not test to see if it works as expected
 
 
 ## 5. k3s - lightweight Kubernetes 
