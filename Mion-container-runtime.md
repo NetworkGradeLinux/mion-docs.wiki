@@ -1,4 +1,4 @@
-**Context**
+# Context
 
 The container solution present Mion is an custom built, proof of concept stack inherited from a previous project which is totally unsuitable for use in the project for the following reasons:
 - It was built and intended for use in highly constrained environments - different from the powerful hardware mion currently targets
@@ -8,11 +8,12 @@ The container solution present Mion is an custom built, proof of concept stack i
 - It is currently unmaintained (no commits during the last 3 release cycles) and would be extremely difficult to maintain or extend, considering the way it was implemented and given the projects priorities and limited resources
 - The custom built containers are a mess - containing a full root file systems (not lightweight containers) including GRUB and a kernel
 
-**Potential Technical Solutions**
+# Potential Technical Solutions
 
 Yocto has a number of container solutions available through meta-virtualisation which are maintained upstream and might be used to replace the current solution. Each of these solutions has a different set of PROs and CONs, and might be used in different situations.
 
-1. containerd - core service and software system used by docker and others to provide container functionality in modern linux systems but
+## 1. containerd 
+- core service and software system used by docker and others to provide container functionality in modern linux systems but
 - not clear if it supports container networking out of the box (forgot to test this)
 
 PROs
@@ -24,7 +25,7 @@ CONs
 - requires additional packages to be installed which increases build time and rootfs size (go gcc runc git etc.)
 
 
-2. docker
+## 2. docker
 The de-facto standard in modern container runtime - working (installs and runs) recipe in meta-virt
 
 PROs
@@ -36,7 +37,7 @@ CONs
 - possibly a number of bugs to fix - not sure how well it'll integrate with Mion
 
 
-3. kubernetes (k8s)
+## 3. kubernetes (k8s)
 Built on the same technologies bit (AFAIK) is intended for a different use case -
 - appears to build and install out of the box from meta-virt but i didnt test that it actually works
 
@@ -45,14 +46,14 @@ TODO
 - compare and contrast with docker (and other options)
 
 
-4. podman
+## 4. podman
 
 
-5. k3s - lightweight Kubernetes 
+## 5. k3s - lightweight Kubernetes 
 
 - in meta-virt but not in dunfell branch - would require backporting and maintaining or wait till we have a new lts branch
 
 
-**Next Steps**
+# Next Steps
 
 asdf
