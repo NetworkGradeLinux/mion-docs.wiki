@@ -1,6 +1,8 @@
 * **[Home](Home)**
 * **[Releases](Releases)**
-  * [2021.03 Release Notes](2021.03-Release-Notes)
+  * [2020.12](2020.12)
+  * [2021.03](2021.03)
+  * [2021.06](2021.06)
 * **Mion references**
   * [Supported switches](mion-supported-switches)
   * [Update strategy](Mion-update-strategy)
