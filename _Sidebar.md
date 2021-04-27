@@ -1,8 +1,8 @@
 * **[Home](Home)**
 * **[Releases](Releases)**
   * [0.9 "Achill"](0.9)
-  * [2020.12](2020.12)
-  * [2021.03](2021.03)
+  * [2020.12 "Blasket"](2020.12)
+  * [2021.03 "Copeland"](2021.03)
   * [2021.06](2021.06)
 * **Mion references**
   * [Supported switches](mion-supported-switches)
