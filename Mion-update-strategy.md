@@ -23,17 +23,24 @@ It is our intention to extend the scenario outlined above by enabling users to u
 --- 
 
 What needs to be done in the 2021.06 release cycle:
+
 - should all systems have a package manager installed and should it be enabled / configured by default
 - do we want to maintain a package repo or provide instructions for users to do this themselves
+  - are we ok with the binary distribution nature of packages
 - if so, do we maintain the repos on our infrastructure or do we need mirrors - can we rope anyone into helping
   - packages.mion.io ?
 - do we have to have one repo per machine or could we get to one repo per arch
-- are we ok with the binary distribution nature of packages
+
 - what needs to be done with ci to get this working
+  - what are the world build commands?
+  - do we really want to provide world builds considering that we cannot validate the packages that are being built or distributed or do we want to limit the scope to updates of default packages + curated list of extra packages
+
 - are there any genuine reasons not to use opkg/ipk - seriously needs to be a very good reason
   - it is more difficult to update using IPK because it doesnt figure out the deps but since we are on the dunfell stable branch for all submodules it is possible that updates to packages will actually be miniman - how do we measure update frequency of base packages?
-- do we really want to provide world builds considering that we cannot validate the packages that are being built or distributed or do we want to limit the scope to updates of default packages + curated list of extra packages
+
+
 - whatever solution we come up with - what is the overhead in maintaining it all, week to week, and do we have the resources to do it?
+
 - what questions/issues did i miss? comments below.. 
 
 
