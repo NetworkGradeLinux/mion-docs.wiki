@@ -100,6 +100,8 @@ FIXME - this all needs to be cleaned up
 - how to run the tests
 - what is the expected outcome
 
+> A portion of the above FIXME is answered already, but was moved to [Automated-testing](https://github.com/NetworkGradeLinux/mion-docs/wiki/Automated-testing). Background info should perhaps be kept there, with this page being limited to checklist points
+ 
 - [ ] Check basic utilities *if* automated runtime testing is not
       available. See list of utilities **TODO: list any runtime test config**
 - [ ] Build image with [ptest](#package-tests) support with ptest-runner installed.
