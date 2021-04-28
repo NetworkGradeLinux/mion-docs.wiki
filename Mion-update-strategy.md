@@ -30,7 +30,8 @@ What needs to be done in the 2021.06 release cycle:
 - do we have to have one repo per machine or could we get to one repo per arch
 - are we ok with the binary distribution nature of packages
 - what needs to be done with ci to get this working
-- are there any genuine reasons not to use opkg/ipk - seriously needs to be a very good reason 
+- are there any genuine reasons not to use opkg/ipk - seriously needs to be a very good reason
+  - it is more difficult to update using IPK because it doesnt figure out the deps but since we are on the dunfell stable branch for all submodules it is possible that updates to packages will actually be miniman - how do we measure update frequency of base packages?
 - do we really want to provide world builds considering that we cannot validate the packages that are being built or distributed or do we want to limit the scope to updates of default packages + curated list of extra packages
 - whatever solution we come up with - what is the overhead in maintaining it all, week to week, and do we have the resources to do it?
 - what questions/issues did i miss? comments below.. 
