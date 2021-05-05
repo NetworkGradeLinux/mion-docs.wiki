@@ -27,6 +27,9 @@ See Template Below. Minutes are organized with most recent meeting on top.
 Niamh, Gawen, John, Kat, Beth
 
 ### Minutes
+John T
+
+### Notes
 Plan is to go over all the open bugs to see if we can do anything to move them along -
 - meta-mion-sde#12 - BF this is fine as it is, ill get to it
 - meta-mion-sde#20 - BF/GD discussing if this is fixable, GD suggests moving to backlog
