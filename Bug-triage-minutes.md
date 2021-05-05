@@ -21,6 +21,26 @@ See Template Below. Minutes are organized with most recent meeting on top.
 
 --------------------------------------------------------------------------------
 
+## 2021-05-05
+
+### Attending
+Niamh, Gawen, John, Kat, Beth
+
+### Minutes
+Plan is to go over all the open bugs to see if we can do anything to move them along -
+- meta-mion-sde#12 - BF this is fine as it is, ill get to it
+- meta-mion-sde#20 - BF/GD discussing if this is fixable, GD suggests moving to backlog
+- meta-mion-bsp#1 - BF suggests marking as Low and moving to backlog
+- meta-mion-bsp#27 - GD doesnt have time to look at this - remove from this release and move to backlog
+- meta-mion-sde#17 - BF leave this here
+- meta-mion-sde#15 - BF leave this here
+- meta-mion-sde#1 - BF move to backlog
+- meta-mion-bsp#47 - BF thinks she knows what this is and will look at it
+- meta-mion-bsp#45 - BF/GD move to medium, JT will take a look and book some time to for us to look at this next week
+- meta-mion-sde#13 - BF knows what the issue is and will fix it
+
+--------------------------------------------------------------------------------
+
 ## 2021-04-21
 
 ### Attending
