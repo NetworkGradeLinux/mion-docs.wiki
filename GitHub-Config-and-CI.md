@@ -25,6 +25,6 @@ In order for GitHub builds in the `mion-ci` repo to be triggered by commits from
 
 Subscribe to the repo in the NGL/gh-notify channel with the following command
 
-`/github subscribe NetworkGradeLinux/<repo>
+`/github subscribe NetworkGradeLinux/<repo>`
 
 This will enable notifications to the channel for issues, pulls, commits and releases by default
