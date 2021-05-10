@@ -39,6 +39,9 @@
 - Release notes added to the wiki under the `Releases` section - this should include a list of the changes per repo since the last release which can be generated using the script in the [mion-ci repo](https://github.com/NetworkGradeLinux/mion-ci)
 - Release announcement by email to interested parties and notification in Slack
 
+## Post-release
+- Go through all of the main repos and delete the merged branches, ask all devs to clean up stale branches.
+
 #### Format for annotated tags and GitHub release text
 1. *Main features and improvements*
 1. *Notable bug fixes*
