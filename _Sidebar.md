@@ -11,6 +11,7 @@
 * **Process Docs**
   * [Bug logging and triage](Bug-logging-and-triage-process)
   * [Git Workflow](Git-Workflow)
+  * [GitHub Config and CI](https://github.com/NetworkGradeLinux/mion-docs/wiki/GitHub-Config-and-CI)
   * [Automated testing](Automated-testing)
   * [Release Test plan](Release-Test-plan)
   * [Release Process](Release-process)
