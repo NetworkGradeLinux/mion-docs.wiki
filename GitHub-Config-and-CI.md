@@ -3,6 +3,7 @@
 When a new repo has been added to the NGL GitHub, there are a few things which need to be configured:
 
 ### 1. Repo settings
+
 - Settings -> Options ->
   - Features -> disable Wikis and Projects
   - Merge Button -> disable all but "Allow rebase merging" (this keeps the history very clean)
@@ -18,3 +19,4 @@ When a new repo has been added to the NGL GitHub, there are a few things which n
 
 ### 2. GitHub actions
 
+In order for GitHub builds in the `mion-ci` repo to be triggered by commits from other repos it is necessary to add a repo dispatch. An example of this can be found in `.github/workflows/workflow_dispatch.yml` in most of the main NGL repos. 
