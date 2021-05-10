@@ -19,4 +19,12 @@ When a new repo has been added to the NGL GitHub, there are a few things which n
 
 ### 2. GitHub actions
 
-In order for GitHub builds in the `mion-ci` repo to be triggered by commits from other repos it is necessary to add a repo dispatch. An example of this can be found in `.github/workflows/workflow_dispatch.yml` in most of the main NGL repos. 
+In order for GitHub builds in the `mion-ci` repo to be triggered by commits from other repos it is necessary to add a repo dispatch. An example of this can be found in `.github/workflows/workflow_dispatch.yml` in most of the main NGL repos.
+
+### 3. Slack
+
+Subscribe to the repo in the NGL/gh-notify channel with the following command
+
+`/github subscribe NetworkGradeLinux/<repo>
+
+This will enable notifications to the channel for issues, pulls, commits and releases by default
