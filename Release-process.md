@@ -42,6 +42,8 @@
 ## Post-release
 - Go through all of the main repos and delete the merged branches, ask all devs to clean up stale branches.
 
+---
+
 #### Format for annotated tags and GitHub release text
 1. *Main features and improvements*
 1. *Notable bug fixes*
