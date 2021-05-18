@@ -2,7 +2,9 @@
 * **[Releases](Releases)**
   * [2020.12 "Blasket"](2020.12)
   * [2021.03 "Copeland"](2021.03)
-  * [2021.06 "D???"](2021.06)
+  * [2021.06 "Dernish"](2021.06)
+  * [2021.09 "Eighter"](2021.09)
+  * [2021.12 "Fota"](2021.12)
 * **Mion references**
   * [Supported switches](mion-supported-switches)
   * [Update strategy](Mion-update-strategy)
