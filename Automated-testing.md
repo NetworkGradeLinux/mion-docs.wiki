@@ -14,13 +14,11 @@ detailed in the Yocto Project wiki on
 be done whenever possible for packages that add important functionality; i.e.
 `onlpdump` provided by `onlpv1`.
 
- To make things easy, there's ptest-runner, which runs all the ptests on the
- target. To enable them, add the following to `local.conf`:
+To make things easy, there's ptest-runner, which runs all the ptests on the
+target.
 
-```shell
-EXTRA_IMAGE_FEATURES += " ptest-pkgs"
-IMAGE_INSTALL_append = "ptest-runner"
-```
+> Be sure that `DISTRO_FEATURE_append += " ptest"` is in your local.conf
+before building!
 
 Log into the target and run `ptest-runner`. Individual ptests can be found in
 `/usr/lib/<package>/ptest`. Note that ptest-runner does not save the results.
