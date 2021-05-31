@@ -10,6 +10,7 @@
   * [Update strategy](Mion-update-strategy)
   * [Development images](https://github.com/NetworkGradeLinux/mion-docs/wiki/Development-images)
   * [UEFI Secure boot](UEFI-Secure-Boot)
+  * [Customising Mion](https://github.com/NetworkGradeLinux/mion-docs/wiki/Customising-Mion)
 * **Process Docs**
   * [Bug logging and triage](Bug-logging-and-triage-process)
   * [Git Workflow](Git-Workflow)
