@@ -26,6 +26,9 @@ See Template Below. Minutes are organized with most recent meeting on top.
 Niamh, Gawen, John, Kat, Beth
 
 ### Minutes
+John T
+
+### Notes
 The following issues were discussed
 - m-m-sde#10/12 	BF to note, will try to look at these during release cycle
 - m-m-sde#29 		BF: we will try to get to this after code freeze
