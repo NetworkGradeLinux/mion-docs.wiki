@@ -30,16 +30,16 @@ John T
 
 ### Notes
 The following issues were discussed
-- m-m-sde#10/12 	BF to note, will try to look at these during release cycle
-- m-m-sde#29 		BF: we will try to get to this after code freeze
-- m-m-st#3 		BF: we will look at this shortly
-- m-m-bsp#59 		GD to confirm if this can be closed - assigned
-- m-m-bsp#58		BF: we will investigate this one - JT to see if this happens on the BF2556
-- m-m#113			BF: new bug to track that the uboot onie thing needs to be fixed
+- m-m-sde#10/12 - BF to note, will try to look at these during release cycle
+- m-m-sde#29 - BF: we will try to get to this after code freeze
+- m-m-st#3 - BF: we will look at this shortly
+- m-m-bsp#59 - GD to confirm if this can be closed - assigned
+- m-m-bsp#58 - BF: we will investigate this one - JT to see if this happens on the BF2556
+- m-m#113 - BF: new bug to track that the uboot onie thing needs to be fixed
 - KP - lots of docs sutuff, question on weather it should be one issue or many? talk to 
-- m-m-bsp#47		Closed out as the
-- m-m#73			Got hardware now - moving back to in progress
-- m-docs#168		Assigned to BF
+- m-m-bsp#47 - Closed out as the
+- m-m#73 - Got hardware now - moving back to in progress
+- m-docs#168 - Assigned to BF
 
 ### Project Manager
 
