@@ -38,7 +38,7 @@ The following issues were discussed
 - m-m#113			BF: new bug to track that the uboot onie thing needs to be fixed
 - KP - lots of docs sutuff, question on weather it should be one issue or many? talk to 
 - m-m-bsp#47		Closed out as the
-- m-m-73			Got hardware now - moving back to in progress
+- m-m#73			Got hardware now - moving back to in progress
 - m-docs#168		Assigned to BF
 
 ### Project Manager
