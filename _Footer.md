@@ -1,1 +1,3 @@
+mion-docs is licensed under CC BY-SA 4.0. for more information, see LICENSE.md
+
 © 2021 Network Grade Linux. Copyright © 2021 Network Grade Linux The Linux Foundation®. All rights reserved. The Linux Foundation has registered trademarks and uses trademarks. For a list of trademarks of The Linux Foundation, please see our [Trademark Usage page](https://www.linuxfoundation.org/trademark-usage) page. Linux is a registered trademark of Linus Torvalds. [Privacy Policy](https://www.linuxfoundation.org/privacy) and [Terms of Use](https://www.linuxfoundation.org/terms).
