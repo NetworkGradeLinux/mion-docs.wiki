@@ -8,11 +8,15 @@ Note that the stratum recipe simply downloads the .deb archive provided by the S
 ### Installing stratum
 
 1. Stratum currently depends on the Barefoot SDE - FIXME where is this documented?
-1. Clone the meta-mion-stratum layer to your mion directory
+1. Clone the `meta-mion-stratum` layer to your mion directory
 `git clone git@github.com:NetworkGradeLinux/meta-mion-stratum.git`
 1. Add the `meta-mion-stratum` layer to `build/conf/bblayers.conf`
 1. Add the following to the bottom of build/conf/local.conf `IMAGE_INSTALL += " stratum"`
 1. Build and install an image as normal
 
+**NOTE: The stratum recipe depends on the Barefoot SDE (FIXME LINK)**
+
 ### Starting Stratum
-TODO
+- Stratum documentation is provided [here](https://github.com/stratum/stratum/blob/main/README.md)
+
+Stratum provides a startup script which can be found in /usr/bin/start-stratum.sh and is available [here](https://github.com/stratum/stratum/blob/main/stratum/hal/bin/barefoot/deb/start-stratum.sh) to view
