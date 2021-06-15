@@ -47,7 +47,7 @@ added to the errata, as required.
 
 ---
 
-## 1. Build process and OS
+## 1. Core tests - Build process and OS [Cxxx]
 
 Test that the system builds when starting from an empty directory and the
 any instructions in the docs are correct.
@@ -60,7 +60,7 @@ boot up.
 
 #### Getting Started Guide
 
-- [ ] Walk through the steps outlined in the
+- [C001] Walk through the steps outlined in the
   [Getting Started Guide](https://docs.mion.io/latest/getting-started/) and 
   verify that an ONIE image is created
 
@@ -68,10 +68,10 @@ boot up.
 
 Using one of the reference switches:
 
-- [ ] Boot the test system (reference switch) into ONIE* and install the
+- [C010] Boot the test system (reference switch) into ONIE* and install the
 image using `onie-nos-install <image_url>`
-- [ ] Verify that the install completes sucessfully and reboots
-- [ ] Verify that the GRUB/u-boot menu entry is correct and boots
+- [C011] Verify that the install completes sucessfully and reboots
+- [C012] Verify that the GRUB/u-boot menu entry is correct and boots
 
 \* NOTE: It is expected that the ONIE version installed is relatively recent
 
@@ -83,22 +83,22 @@ image using `onie-nos-install <image_url>`
 These tests are intended to check that the system boots correctly and that the
 OS itself is working correctly with no new or unexpected issues:
 
-- [ ] System boots with no error messages in the log (dmesg)
-- [ ] Check for failed systemd services using systemctl `systemctl list-units --failed`
-- [ ] Power cycle the switch and confirm that there are no unexpected errors
-- [ ] Ensure package manager is working. Currently we're using opkg for the default package management. A simple way to test this is running `opkg update; for i in `opkg list_installed | sed 's/ - .*//'`; do opkg upgrade $i; done`
-- [ ] Build image with [ptest](#package-tests) support with ptest-runner installed.
-- [ ] Follow [instructions](https://docs.mion.io/latest/installing_mion/) on how
+- [C100] System boots with no error messages in the log (dmesg)
+- [C101] Check for failed systemd services using systemctl `systemctl list-units --failed`
+- [C102] Power cycle the switch and confirm that there are no unexpected errors
+- [C103] Ensure package manager is working. Currently we're using opkg for the default package management. A simple way to test this is running `opkg update; for i in `opkg list_installed | sed 's/ - .*//'`; do opkg upgrade $i; done`
+- [C104] Build image with [ptest](#package-tests) support with ptest-runner installed.
+- [C105] Follow [instructions](https://docs.mion.io/latest/installing_mion/) on how
       to install image. Bare metal installs will require assistance from the
       switch lab or support for a remote USB device.
-- [ ] Run ptest-runner, directing the output to `<VENDOR><MACHINE>.log` and
+- [C106] Run ptest-runner, directing the output to `<VENDOR><MACHINE>.log` and
       commit the file to
       [mion-testing](https://github.com/NetworkGradeLinux/mion-testing), saving
       to `<RELASE NAME>_ptests/`. If older log exists, replace. Review file for
       any failed tests. If time permits, add `SUMMARY:` at top of log with a
       list of failed tests.
 
-## 3. BSP / hardware / platform specific support
+## 2. BSP / hardware / platform specific support [Pxxx]
 
 Some machines only support certain image types, some multiple. For example, the Delta TN48m only supports the DENT images, while the Storidis switches support ONLP and Stratum.
 
@@ -116,18 +116,18 @@ Some machines only support certain image types, some multiple. For example, the 
 
 ### 1. ONLP
 
-- [ ] Check for ONLP errors in the boot sequence with `dmesg`
-- [ ] Run `onlps` and/or `onlpdump` and verify that the output is correct (per machine)
-- [ ] Run `onlps chassis onie show`
-- [ ] Run `onlps chassis asset show`
-- [ ] Run `onlps chassis env`
-- [ ] Run `onlps sfp inventory`
-- [ ] Run `onlps sfp bitmaps`
-- [ ] Run `onlps sfp dev read <port> <devaddr> <addr> <len>` eg onlps sfp dev read 49 0x50 0 256
-- [ ] Run `onlps platform manager run 30`
-- [ ] Run `onlps fan percentage get 1; sleep 5; onlps fan percentage set 1 100` You will want to reset the fan speed with the got percentage in the first part of the command
-- [ ] Run `onlps oid to json psu-1 debug-all`
-- [ ] Run `onlps chassis debug show`
+- [P001] Check for ONLP errors in the boot sequence with `dmesg`
+- [P002] Run `onlps` and/or `onlpdump` and verify that the output is correct (per machine)
+- [P003] Run `onlps chassis onie show`
+- [P004] Run `onlps chassis asset show`
+- [P005] Run `onlps chassis env`
+- [P006] Run `onlps sfp inventory`
+- [P007] Run `onlps sfp bitmaps`
+- [P008] Run `onlps sfp dev read <port> <devaddr> <addr> <len>` eg onlps sfp dev read 49 0x50 0 256
+- [P009] Run `onlps platform manager run 30`
+- [P010 Run `onlps fan percentage get 1; sleep 5; onlps fan percentage set 1 100` You will want to reset the fan speed with the got percentage in the first part of the command
+- [P011] Run `onlps oid to json psu-1 debug-all`
+- [P012] Run `onlps chassis debug show`
 
 ### 2. DENT
 
