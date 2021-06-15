@@ -125,7 +125,7 @@ Some machines only support certain image types, some multiple. For example, the 
 - [P007] Run `onlps sfp bitmaps`
 - [P008] Run `onlps sfp dev read <port> <devaddr> <addr> <len>` eg onlps sfp dev read 49 0x50 0 256
 - [P009] Run `onlps platform manager run 30`
-- [P010 Run `onlps fan percentage get 1; sleep 5; onlps fan percentage set 1 100` You will want to reset the fan speed with the got percentage in the first part of the command
+- [P010] Run `onlps fan percentage get 1; sleep 5; onlps fan percentage set 1 100` You will want to reset the fan speed with the got percentage in the first part of the command
 - [P011] Run `onlps oid to json psu-1 debug-all`
 - [P012] Run `onlps chassis debug show`
 
