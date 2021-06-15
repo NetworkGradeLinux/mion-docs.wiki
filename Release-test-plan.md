@@ -111,7 +111,6 @@ Some machines only support certain image types, some multiple. For example, the 
 |stordis-bf2556x-1t   |Yes (John) |Yes   |No     |Yes       |Yes            |       |
 |stordis-bf6064x-t    |Yes (Gawen)|Yes   |No     |Yes       |Yes            |       |
 
-These images can be gotten from the CI server for testing purposes at 
 
 ### 1. ONLP
 
