@@ -84,24 +84,7 @@ OS itself is working correctly with no new or unexpected issues:
 - [ ] System boots with no error messages in the log (dmesg)
 - [ ] Check for failed systemd services using systemctl `systemctl list-units --failed`
 - [ ] Power cycle the switch and confirm that there are no unexpected errors
-- [ ] TODO: What additional checks are needed?
-
-TODO: Some of these can be done with the Automated Runtime Testing, and as such
-should likely be moved.
-
-## 2. ptest
-
-FIXME - this all needs to be cleaned up
-- what is the point of these tests - what are they trying to achieve
-- where to get these images
-- how to flash them
-- how to run the tests
-- what is the expected outcome
-
-> A portion of the above FIXME is answered already, but was moved to [Automated-testing](https://github.com/NetworkGradeLinux/mion-docs/wiki/Automated-testing). Background info should perhaps be kept there, with this page being limited to checklist points
- 
-- [ ] Check basic utilities *if* automated runtime testing is not
-      available. See list of utilities **TODO: list any runtime test config**
+- [ ] Ensure package manager is working. Currently we're using opkg for the default package management. A simple way to test this is running `opkg update; for i in `opkg list_installed | sed 's/ - .*//'`; do opkg upgrade $i; done`
 - [ ] Build image with [ptest](#package-tests) support with ptest-runner installed.
 - [ ] Follow [instructions](https://docs.mion.io/latest/installing_mion/) on how
       to install image. Bare metal installs will require assistance from the
@@ -118,17 +101,17 @@ FIXME - this all needs to be cleaned up
 Some machines only support certain image types, some multiple. For example, the Delta TN48m only supports the DENT images, while the Storidis switches support ONLP and Stratum.
 
 
-|Machine              |Access     |ONLP  | DENT  | Stratum  | Barefoot SDE  |
+|Machine              |Access     |ONLP  | DENT  | Stratum  | Barefoot SDE  | Notes |
 |---|---|---|---|---|---|
-|accton-asgvolt64     |No         |Yes   |No     |No        |No             |
-|accton-wedge100bf-32x|No         |Yes   |No     |No        |No             |
-|accton-wedge100bf-65x|No         |Yes   |No     |No        |No             |
-|qemu-x86_64          |Yes        |Yes   |No     |No        |No             |
-|delta-tn48m          |Yes (Eilís)|No    |Yes    |No        |No             |
-|stordis-bf2556x-1t   |Yes (John) |Yes   |No     |Yes       |Yes            |
-|stordis-bf6064x-t    |Yes (Gawen)|Yes   |No     |Yes       |Yes            |
+|accton-asgvolt64     |No         |Yes   |No     |No        |No             |       |
+|accton-wedge100bf-32x|No         |Yes   |No     |No        |No             |       |
+|accton-wedge100bf-65x|No         |Yes   |No     |No        |No             |       |
+|qemu-x86_64          |Yes        |Yes   |No     |No        |No             |       |
+|delta-tn48m          |Yes (Eilís)|No    |Yes    |No        |No             |initramfs images only       |
+|stordis-bf2556x-1t   |Yes (John) |Yes   |No     |Yes       |Yes            |       |
+|stordis-bf6064x-t    |Yes (Gawen)|Yes   |No     |Yes       |Yes            |       |
 
-These images can be gotten from the CI server for testing
+These images can be gotten from the CI server for testing purposes at 
 
 ### 1. ONLP
 
