@@ -8,30 +8,28 @@ for general release information.
 
 ## Scope of testing
 
-This test plan outlines the (mostly) manual testing that is done prior to releases. 
-
-For CI/automated testing, see
+This test plan outlines the (mostly) manual testing that is done prior to releases. Future release should take the work collected here and automate it. For CI/automated testing, see
 [automated testing](Automated-testing.md).
 
-The following systems are out of scope for this testing:
+The following systems are for now, out of scope for this testing:
 - Secure boot
 - Container runtime and guests
 
 ### Reference switches
 
-Board Support Packs (BSPs) are provided for a number of other switches outlined in the
+Board Support Packages (BSPs) are provided for a number of other switches outlined in the
 [mion supported switches](mion-supported-switches.md). Several of the switches on the page
 are marked as reference switches, meaning that they are the main hardware platforms used 
 for development, testing and validation by the project.
 
 ### Expected outcome of testing
 
-Release testing is intended to find and log or fix any new bugs or regressions which might not have
-otherwise been noticed during the development cycle. Due to the nature of the system being
-developed, most of these tests will need to be completed manually. The resulting bugs/regressions
-will need to be either fixed (if relatively trivial) or logged and triaged, if necessary. 
+Release testing is intended to find any new bugs or regressions which might not have
+otherwise been noticed during the development cycle so they can be fixed. 
 
-Before logging any bugs/regressions, make sure that there a issue doesnt already exist in any
+The current expectation is that these tests will be run manually with future releases moving what can be automated into the automated QA testing. The resulting bugs/regressions will need to be either fixed (if relatively trivial) or logged and triaged for future releases, if necessary. 
+
+Before logging any bugs/regressions, make sure that there a issue doesn't already exist in any
 of the GitHub repos. FIXME add a link to the query here
 
 - If it is clear where in the code the issue is, log it directly to the correct GitHub repo and
@@ -64,14 +62,14 @@ boot up.
   [Getting Started Guide](https://docs.mion.io/latest/getting-started/) and 
   verify that an ONIE image is created
 
-#### ONIE
+#### Installation with ONIE
 
 Using one of the reference switches:
 
 - [ ] Boot the test system (reference switch) into ONIE* and install the
 image using `onie-nos-install <image_url>`
 - [ ] Verify that the install completes sucessfully and reboots
-- [ ] Verify that the GRUB boot menu entry is correct and boots
+- [ ] Verify that the GRUB/u-boot menu entry is correct and boots
 
 \* NOTE: It is expected that the ONIE version installed is relatively recent
 
@@ -116,6 +114,21 @@ FIXME - this all needs to be cleaned up
       list of failed tests.
 
 ## 3. BSP / hardware / platform specific support
+
+Some machines only support certain image types, some multiple. For example, the Delta TN48m only supports the DENT images, while the Storidis switches support ONLP and Stratum.
+
+
+|Machine              |Access     |ONLP  | DENT  | Stratum  | Barefoot SDE  |
+|---|---|---|---|---|---|
+|accton-asgvolt64     |No         |Yes   |No     |No        |No             |
+|accton-wedge100bf-32x|No         |Yes   |No     |No        |No             |
+|accton-wedge100bf-65x|No         |Yes   |No     |No        |No             |
+|qemu-x86_64          |Yes        |Yes   |No     |No        |No             |
+|delta-tn48m          |Yes (Eilís)|No    |Yes    |No        |No             |
+|stordis-bf2556x-1t   |Yes (John) |Yes   |No     |Yes       |Yes            |
+|stordis-bf6064x-t    |Yes (Gawen)|Yes   |No     |Yes       |Yes            |
+
+These images can be gotten from the CI server for testing
 
 ### 1. ONLP
 
