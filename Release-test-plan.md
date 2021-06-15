@@ -102,7 +102,7 @@ Some machines only support certain image types, some multiple. For example, the 
 
 
 |Machine              |Access     |ONLP  | DENT  | Stratum  | Barefoot SDE  | Notes |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 |accton-asgvolt64     |No         |Yes   |No     |No        |No             |       |
 |accton-wedge100bf-32x|No         |Yes   |No     |No        |No             |       |
 |accton-wedge100bf-65x|No         |Yes   |No     |No        |No             |       |
