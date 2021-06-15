@@ -15,6 +15,8 @@ The following systems are for now, out of scope for this testing:
 - Secure boot
 - Container runtime and guests
 
+For QA testing we provide a [test matrix spreadsheet](test-matrix-spreadsheet.md)
+
 ### Reference switches
 
 Board Support Packages (BSPs) are provided for a number of other switches outlined in the
