@@ -121,28 +121,29 @@ FIXME - this all needs to be cleaned up
 
 - [ ] Check for ONLP errors in the boot sequence with `dmesg`
 - [ ] Run `onlps` and/or `onlpdump` and verify that the output is correct (per machine)
+- [ ] Run `onlps chassis onie show`
+- [ ] Run `onlps chassis asset show`
+- [ ] Run `onlps chassis env`
+- [ ] Run `onlps sfp inventory`
+- [ ] Run `onlps sfp bitmaps`
+- [ ] Run `onlps sfp dev read <port> <devaddr> <addr> <len>` eg onlps sfp dev read 49 0x50 0 256
+- [ ] Run `onlps platform manager run 30`
+- [ ] Run `onlps fan percentage get 1; sleep 5; onlps fan percentage set 1 100` You will want to reset the fan speed with the got percentage in the first part of the command
+- [ ] Run `onlps oid to json psu-1 debug-all`
+- [ ] Run `onlps chassis debug show`
 
-### 2. TODO
+### 2. DENT
 
-FIXME - other than ONLP, what can we test?
+DENT testing should be fairly similar to ONLP testing.
 
-## 4. Application / SDE testing
-
-TODO testing intended to check that an SDE and the applications which rely on it
-are functioning correctly
-
-### 1. Barefoot SDE
-
-TODO
-
-### 2. ONL
-
-TODO
-
-### 3. DENT
+### 3. Stratum
 
 TODO
 
-### 4. Stratum
+## 3. ASIC testing
+
+This section is about exercising and testing the various ASIC SDEs
+
+### 1. Tofino based systems.
 
 TODO
