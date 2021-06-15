@@ -10,8 +10,8 @@
 |power cycles with no errors||||||||
 |Ptest-runner builds and installs||||||||
 |ptest run||||||||
-|Check for ONLP errors in the boot sequence with `dmesg`||||||||
-|Run `onlps` and/or `onlpdump` and verify that the output is correct (per machine)||||||||
+|Check for ONLP/Dent errors in the boot sequence with `dmesg`||||||||
+|Run `onlps` and/or `onlpdump` and note any errors||||||||
 |Run `onlps chassis onie show`||||||||
 |Run `onlps chassis asset show`||||||||
 |Run `onlps chassis env`||||||||
