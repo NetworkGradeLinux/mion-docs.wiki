@@ -15,7 +15,7 @@ The following systems are for now, out of scope for this testing:
 - Secure boot
 - Container runtime and guests
 
-For QA testing we provide a [test matrix spreadsheet](test-matrix-spreadsheet.md)
+Test output spreadsheet available [HERE](https://docs.google.com/spreadsheets/d/1ajP_V8e8Br2KMgCqQGceh9JOeGntOEEXv2eQW0JS7lc/edit#gid=247801303)
 
 ### Reference switches
 
@@ -44,8 +44,6 @@ and it will triaged by the team
 
 All new issues will have to be triaged prior to the release process and either closed, fixed or 
 added to the errata, as required.
-
-Test output spreadsheet available [HERE](https://docs.google.com/spreadsheets/d/1ajP_V8e8Br2KMgCqQGceh9JOeGntOEEXv2eQW0JS7lc/edit#gid=247801303)
 
 ---
 
