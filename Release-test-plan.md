@@ -100,20 +100,6 @@ OS itself is working correctly with no new or unexpected issues:
 
 ## 2. BSP / hardware / platform specific support [Pxxx]
 
-Some machines only support certain image types, some multiple. For example, the Delta TN48m only supports the DENT images, while the Storidis switches support ONLP and Stratum.
-
-
-|Machine              |Access     |ONLP  | DENT  | Stratum  | Barefoot SDE  | Notes |
-|---|---|---|---|---|---|---|
-|accton-asgvolt64     |No         |Yes   |No     |No        |No             |       |
-|accton-wedge100bf-32x|No         |Yes   |No     |No        |No             |       |
-|accton-wedge100bf-65x|No         |Yes   |No     |No        |No             |       |
-|qemu-x86_64          |Yes        |Yes   |No     |No        |No             |       |
-|delta-tn48m          |Yes (Eilís)|No    |Yes    |No        |No             |initramfs images only       |
-|stordis-bf2556x-1t   |Yes (John) |Yes   |No     |Yes       |Yes            |       |
-|stordis-bf6064x-t    |Yes (Gawen)|Yes   |No     |Yes       |Yes            |       |
-
-
 ### 1. ONLP
 
 - [P001] Check for ONLP errors in the boot sequence with `dmesg`
