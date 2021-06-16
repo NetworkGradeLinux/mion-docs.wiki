@@ -43,7 +43,9 @@ add the issue to the "TODO" column of the
 and it will triaged by the team
 
 All new issues will have to be triaged prior to the release process and either closed, fixed or 
-added to the errata, as required. 
+added to the errata, as required.
+
+Test output spreadsheet available [HERE](https://docs.google.com/spreadsheets/d/1ajP_V8e8Br2KMgCqQGceh9JOeGntOEEXv2eQW0JS7lc/edit#gid=247801303)
 
 ---
 
