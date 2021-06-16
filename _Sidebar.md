@@ -11,6 +11,7 @@
   * [Development images](https://github.com/NetworkGradeLinux/mion-docs/wiki/Development-images)
   * [UEFI Secure boot](UEFI-Secure-Boot)
   * [Customising Mion](https://github.com/NetworkGradeLinux/mion-docs/wiki/Customising-Mion)
+  * [Stratum](Stratum)
 * **Process Docs**
   * [Bug logging and triage](Bug-logging-and-triage-process)
   * [Git Workflow](Git-Workflow)
