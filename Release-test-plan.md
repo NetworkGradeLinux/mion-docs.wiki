@@ -60,11 +60,14 @@ boot up.
 
 #### Build
 - [C000] Build an image using a clean checkout of mion (sub repos and 
-  submodules) with an empty sstate and build directory and verify that
-  an image is created
+  submodules) with an empty sstate and build directory
+  - Verify that the build completes without errors
+  - Verify that a valid ONIE image is created
 - [C001] Walk through the steps outlined in the
-  [Getting Started Guide](https://docs.mion.io/latest/getting-started/) and 
-  verify that an ONIE image is created
+  [Getting Started Guide](https://docs.mion.io/latest/getting-started/)
+  - Verify that the steps outlined int the document are correct and make sense
+  - Verify that the build completes without errors
+  - Verify that a valid ONIE image is created
 
 #### Installation with ONIE
 
