@@ -91,7 +91,7 @@ OS itself is working correctly with no new or unexpected issues:
 - [C100] System boots with no error messages in the log (dmesg)
 - [C101] Check for failed systemd services using systemctl `systemctl list-units --failed`
 - [C102] Power cycle the switch and confirm that there are no unexpected errors
-- [C103] Ensure package manager is working. Currently we're using opkg for the default package management. A simple way to test this is running `opkg update; for i in `opkg list_installed | sed 's/ - .*//'`; do opkg upgrade $i; done`
+- [C103] Ensure package manager is working with `opkg update`
 - [C104] Build image with [ptest](#package-tests) support with ptest-runner installed.
 - [C105] Follow [instructions](https://docs.mion.io/latest/installing_mion/) on how
       to install image. Bare metal installs will require assistance from the
