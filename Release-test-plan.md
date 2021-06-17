@@ -75,8 +75,8 @@ Using one of the reference switches:
 
 - [C010] Boot the test system (reference switch) into ONIE* and install the
 image using `onie-nos-install <image_url>` or ``onie-nos-install <local_file>`
-- [C011] Verify that the install completes sucessfully and reboots
-- [C012] Verify that the GRUB/u-boot menu entry is correct and boots
+  - Verify that the install completes sucessfully and reboots
+- [C011] Verify that the GRUB/u-boot menu entry is correct and boots
 
 \* NOTE: It is expected that the ONIE version installed is relatively recent
 
