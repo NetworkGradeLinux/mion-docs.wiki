@@ -64,7 +64,7 @@ boot up.
   - Verify that the build completes without errors
   - Verify that a valid ONIE image is created
 - [C001] Walk through the steps outlined in the
-  [Getting Started Guide](https://docs.mion.io/latest/getting-started/)
+  [Getting Started Guide](https://github.com/NetworkGradeLinux/mion-docs/blob/dunfell/docs/getting-started.md)
   - Verify that the steps outlined int the document are correct and make sense
   - Verify that the build completes without errors
   - Verify that a valid ONIE image is created
