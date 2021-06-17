@@ -58,8 +58,9 @@ These tests are intended to check that the main documentation is correct and
 can be used to create a valid image which can be flashed to a switch and will
 boot up.
 
-#### Getting Started Guide
-
+#### Build
+- [C000] Build an image using a clean checkout of mion (sub repos and 
+  submodules) with an empty sstate and build directory
 - [C001] Walk through the steps outlined in the
   [Getting Started Guide](https://docs.mion.io/latest/getting-started/) and 
   verify that an ONIE image is created
@@ -69,7 +70,7 @@ boot up.
 Using one of the reference switches:
 
 - [C010] Boot the test system (reference switch) into ONIE* and install the
-image using `onie-nos-install <image_url>`
+image using `onie-nos-install <image_url>` or ``onie-nos-install <local_file>`
 - [C011] Verify that the install completes sucessfully and reboots
 - [C012] Verify that the GRUB/u-boot menu entry is correct and boots
 
