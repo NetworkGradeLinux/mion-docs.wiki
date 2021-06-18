@@ -107,6 +107,7 @@ OS itself is working correctly with no new or unexpected issues:
 
 ### 1. ONLP
 
+**FIXME - there seems to be a lot of redundancy/duplication here, can this be trimmed this down?** 
 - [P001] Check for ONLP errors in the boot sequence with `dmesg`
 - [P002] Run `onlps` and/or `onlpdump` and verify that the output is correct (per machine)
 - [P003] Run `onlps chassis onie show`
