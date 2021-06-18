@@ -116,6 +116,7 @@ OS itself is working correctly with no new or unexpected issues:
 - [P006] Run `onlps sfp inventory`
 - [P007] Run `onlps sfp bitmaps`
 - [P008] Run `onlps sfp dev read <port> <devaddr> <addr> <len>` eg onlps sfp dev read 49 0x50 0 256
+  - FIXME This test needs to be defined per system and presumably requires hardware to be plugged in
 - [P009] Run `onlps platform manager run 30`
 - [P010] Run `onlps fan percentage get 1; sleep 5; onlps fan percentage set 1 100` You will want to reset the fan speed with the got percentage in the first part of the command
 - [P011] Run `onlps oid to json psu-1 debug-all`
