@@ -105,8 +105,7 @@ OS itself is working correctly with no new or unexpected issues:
 ### 1. ONLPv1
 
 - [P001] Check for ONLP errors in the boot sequence with `dmesg`
-- [P002] Run `onlps` and/or `onlpdump` and verify that the output is correct (per machine)
-  - FIXME not clear what the difference is between the two options and which should be used
+- [P002] Run `onlps` and verify that the output is correct (per machine)
 
 ### 1. ~~ONLPv2~~ FIXME
 - [P???] Run `onlps chassis onie show`
