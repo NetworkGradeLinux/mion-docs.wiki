@@ -5,13 +5,14 @@
   * [2021.06 "Dernish"](2021.06)
   * [2021.09 "Eighter"](2021.09)
   * [2021.12 "Fota"](2021.12)
-* **Mion references**
+* **mion references**
   * [Supported switches](mion-supported-switches)
   * [Update strategy](Mion-update-strategy)
   * [Development images](https://github.com/NetworkGradeLinux/mion-docs/wiki/Development-images)
   * [UEFI Secure boot](UEFI-Secure-Boot)
-  * [Customising Mion](https://github.com/NetworkGradeLinux/mion-docs/wiki/Customising-Mion)
+  * [Customising mion](https://github.com/NetworkGradeLinux/mion-docs/wiki/Customising-Mion)
   * [Stratum](Stratum)
+  * [Dent](mion-Dent-support)
 * **Process Docs**
   * [Bug logging and triage](Bug-logging-and-triage-process)
   * [Git Workflow](Git-Workflow)
