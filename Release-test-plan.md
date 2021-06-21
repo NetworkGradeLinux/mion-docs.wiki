@@ -93,10 +93,7 @@ OS itself is working correctly with no new or unexpected issues:
 - [C102] Power cycle the switch and confirm that there are no unexpected errors
 - [C103] Ensure package manager is working with `opkg update`
 - [C104] Build image with [ptest](#package-tests) support with ptest-runner installed.
-- ~~[C105] Follow [instructions](https://docs.mion.io/latest/installing_mion/) on how
-      to install image. Bare metal installs will require assistance from the
-      switch lab or support for a remote USB device.~~ FIXME this test doesnt make any sense - what are we trying to do here?
-- [C106] Run ptest-runner, directing the output to `<VENDOR><MACHINE>.log` and
+- [C105] Run ptest-runner, directing the output to `<VENDOR><MACHINE>.log` and
       commit the file to
       [mion-testing](https://github.com/NetworkGradeLinux/mion-testing), saving
       to `<RELASE NAME>_ptests/`. If older log exists, replace. Review file for
