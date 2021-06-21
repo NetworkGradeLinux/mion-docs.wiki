@@ -105,29 +105,30 @@ OS itself is working correctly with no new or unexpected issues:
 
 ## 2. BSP / hardware / platform specific support [Pxxx]
 
-### 1. ONLP
+### 1. ONLPv1
 
-**FIXME - there seems to be a lot of redundancy/duplication here, can this be trimmed this down?** 
 - [P001] Check for ONLP errors in the boot sequence with `dmesg`
 - [P002] Run `onlps` and/or `onlpdump` and verify that the output is correct (per machine)
   - FIXME not clear what the difference is between the two options and which should be used
-- [P003] Run `onlps chassis onie show`
-- [P004] Run `onlps chassis asset show`
-- [P005] Run `onlps chassis env`
-- [P006] Run `onlps sfp inventory`
-- [P007] Run `onlps sfp bitmaps`
-- [P008] Run `onlps sfp dev read <port> <devaddr> <addr> <len>` eg onlps sfp dev read 49 0x50 0 256
-  - FIXME This test needs to be defined per system and presumably requires hardware to be plugged in
-- [P009] Run `onlps platform manager run 30`
-- [P010] Run `onlps fan percentage get 1; sleep 5; onlps fan percentage set 1 100` You will want to reset the fan speed with the got percentage in the first part of the command
-- [P011] Run `onlps oid to json psu-1 debug-all`
-- [P012] Run `onlps chassis debug show`
 
-### 2. DENT
+### 1. ONLPv2
+- [P010] Run `onlps chassis onie show`
+- [P011] Run `onlps chassis asset show`
+- [P012] Run `onlps chassis env`
+- [P013] Run `onlps sfp inventory`
+- [P014] Run `onlps sfp bitmaps`
+- [P015] Run `onlps sfp dev read <port> <devaddr> <addr> <len>` eg onlps sfp dev read 49 0x50 0 256
+  - FIXME This test needs to be defined per system and presumably requires hardware to be plugged in
+- [P016] Run `onlps platform manager run 30`
+- [P017] Run `onlps fan percentage get 1; sleep 5; onlps fan percentage set 1 100` You will want to reset the fan speed with the got percentage in the first part of the command
+- [P018] Run `onlps oid to json psu-1 debug-all`
+- [P019] Run `onlps chassis debug show`
+
+### 3. DENT
 
 DENT testing should be fairly similar to ONLP testing.
 
-### 3. Stratum
+### 4. Stratum
 
 TODO
 
