@@ -1,6 +1,6 @@
 The [Stratum](https://opennetworking.org/stratum/) project provides an open-source SDN stack
 
-Stratum code is available on the [Stratum GitHub](https://opennetworking.org/stratum/)
+Stratum code is available on the [Stratum GitHub](https://github.com/stratum/stratum)
 
 Recipes for stratum in mion are available in the [meta-mion](https://github.com/NetworkGradeLinux/meta-mion) layer.
 Note that the stratum recipe simply downloads the .deb archive provided by the Stratum project and extracts the contents (binaries, libraries and scripts) to the correct location on the mion filesystem.
