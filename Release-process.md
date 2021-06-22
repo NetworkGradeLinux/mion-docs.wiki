@@ -18,7 +18,7 @@
 1. All submodules have been updated recently 
 1. DISTRO_VERSION have been bumped in meta-mion (see note on release names below) 
 1. Latest CI run passing [CI Actions](https://github.com/APS-Networks/mion-ci/actions)
-1. Smoke test is performed and passing (see below) on all available platforms
+1. (Release teat plan)[https://github.com/NetworkGradeLinux/mion-docs/wiki/Release-Test-plan] has been completed, results logged and discussed as necessary
 1. All issues tagged for this release milestone have been closed or removed from the [mion project board](https://github.com/orgs/NetworkGradeLinux/projects/1)
 1. All new bugs have been triaged (important unresolved bugs must be tracked in the Errata of the release): [mion project board](https://github.com/orgs/NetworkGradeLinux/projects/1) and [issues not in the project board](https://github.com/search?q=no%3Aproject+type%3Aissue+state%3Aopen+repo%3ANetworkGradeLinux%2Fmion+repo%3ANetworkGradeLinux%2Fmeta-mion+repo%3ANetworkGradeLinux%2Fmeta-mion-bsp+repo%3ANetworkGradeLinux%2Fmeta-mion-sde+repo%3ANetworkGradeLinux%2Fmion-docs+repo%3ANetworkGradeLinux%2Fmion-ci+repo%3ANetworkGradeLinux%2Fmeta-mion-backports&type=issues) (NOTE: make sure to update query to include any new repos)
 1. No [outstanding merge requests](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+user%3AAPS-Networks) (release repos and docs, CI, etc.)
