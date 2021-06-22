@@ -13,7 +13,7 @@
   * [Customising mion](https://github.com/NetworkGradeLinux/mion-docs/wiki/Customising-Mion)
   * [Stratum](Stratum)
   * [Dent](mion-Dent-support)
-  * [Barefoot SDE](Barefoot SDE)
+  * [Barefoot SDE](Barefoot-SDE)
 * **Process Docs**
   * [Bug logging and triage](Bug-logging-and-triage-process)
   * [Git Workflow](Git-Workflow)
