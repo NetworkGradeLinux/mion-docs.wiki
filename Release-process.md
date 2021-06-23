@@ -1,8 +1,8 @@
 * The mion project follows a quarterly release cycle, with releases targeting December, March, June and September
-* The development process consists of 10(ish) weeks of development work followed by a feature freeze after which only code that is fixing a specific issue or but will be merged
+* The development process consists of planning, 10(ish) weeks of development work followed by a feature freeze after which only code that is fixing a specific issue or documentation will be merged
 * Releases are named <yocto_branch>-\<year>.\<month>, for example `dunfell-2020.12`
-* Release are code named alphabetically after the [islands of Ireland](https://en.wikipedia.org/wiki/List_of_islands_of_Ireland) - Achill, Blasket, ...
-* Mion aims to keep a stable master branch (currently dunfell) in between releases - no branching strategy is used for features or releases
+* Release are code named alphabetically after the [islands of Ireland](https://en.wikipedia.org/wiki/List_of_islands_of_Ireland)
+* Mion aims to keep a stable master branch (currently dunfell) between releases - no branching strategy is used for features or releases
 * **Strictly no releases on a Friday - EVER - no exceptions**
 
 ## Released and tagged repos:
