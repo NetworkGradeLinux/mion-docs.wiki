@@ -27,12 +27,6 @@
 
 ***
 
-## Smoke test - build and flash an image to supported hardware
-- Clean check out chosen release commits on release branch branch (dunfell) build against those commits 
-- Install the image onto a switch
-- Test that the switch boot up and and the system appears to be working correctly
-- **TODO: define pre-release smoke tests / checks**
-
 ## Creating the release
 - Create and push an annotated tag containing the release notes to the repos listed above
 - Create a "Release" on the top level mion repo, using the new tag and paste in the same release notes 
