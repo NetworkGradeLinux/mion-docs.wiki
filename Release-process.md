@@ -13,6 +13,7 @@
 - meta-mion-sde
 - mion-ci
 - mion-docs
+- mion-testing
 
 # Release checklist - gating criteria
 1. All submodules have been updated recently 
