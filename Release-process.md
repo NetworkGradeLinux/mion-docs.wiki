@@ -36,6 +36,7 @@
 - Release announcement by email to interested parties and notification in Slack
 
 ## Post-release
+- Review test plan after release
 - Go through all of the main repos and delete the merged branches, ask all devs to clean up stale branches.
 
 ---
