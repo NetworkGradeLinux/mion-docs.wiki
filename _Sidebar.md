@@ -25,6 +25,7 @@
   * [Documentation QA](Documentation-QA-and-Testing-Process)
   * [Documentation Maintenance](Documentation-Maintenance-Overview)
 * **[Public Meetings](Public-meetings-overview)**
+  * [Eighter release planning](2021-09-release-planning.md)
   * [Bug triage minutes](Bug-triage-minutes)
   * [Engineering sync](Engineering-sync-minutes)
   * [Docs meeting minutes](Docs-meeting-minutes)
